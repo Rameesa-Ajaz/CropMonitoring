@@ -52,3 +52,134 @@ south_punjab_crop_ccp/
 ├── README.md                # Project documentation
 ├── checkpoints/             # (Generated) Per-task JSON checkpoints
 └── outputs/                 # (Generated) Aggregated latest_results.json
+```
+
+---
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/<your-username>/south-punjab-crop-monitoring-ccp.git
+cd south-punjab-crop-monitoring-ccp
+```
+
+### 2. Create & Activate a Virtual Environment (Recommended)
+* **Windows (PowerShell):**
+  ```powershell
+  python -m venv .venv
+  .\.venv\Scripts\Activate.ps1
+  ```
+* **Linux / macOS / WSL:**
+  ```bash
+  python3 -m venv .venv
+  source .venv/bin/activate
+  ```
+
+### 3. Install Dependencies
+```bash
+pip install -r requirements.txt
+```
+*(Optional for Linux/WSL/Cluster with MPI installed)*:
+```bash
+pip install mpi4py
+```
+
+---
+
+## 🚀 How to Run
+
+Follow these steps in order to test, verify, benchmark, and serve the pipeline:
+
+### Step 1: Run Serial Baseline Only (Optional)
+```bash
+python serial_pipeline.py
+```
+
+### Step 2: Verify Correctness Against Serial Reference
+Ensures numerical equivalence (NDVI tolerance $\le 10^{-4}$ and exact alert count match) between `serial_pipeline.py` and `hybrid_pipeline.py`:
+```bash
+python verify.py
+```
+
+### Step 3: Run Hybrid Pipeline (With Fault-Tolerance Demo)
+Processes all 11 districts, injects a simulated worker crash on `Multan::tile_1`, automatically recovers via retry, writes task checkpoints to `checkpoints/`, and saves aggregated results to `outputs/latest_results.json`:
+
+* **Single-machine / fallback mode:**
+  ```bash
+  python hybrid_pipeline.py
+  ```
+* **Multi-node MPI mode (4 ranks):**
+  ```bash
+  mpirun -np 4 python hybrid_pipeline.py
+  ```
+
+### Step 4: Run Analytical Performance & Season Cost Model
+Outputs the strong scaling table (1, 2, 4, 8 nodes) and the full South Punjab seasonal runtime and cluster cost projection (~95,640 tiles across 24 passes):
+```bash
+python performance_model.py
+```
+
+### Step 5: Run Replicated Web Service & Load Test
+Open **3 separate terminals** inside the project folder to start two API replicas and run the load test:
+
+* **Terminal 1 (Replica 1 — Port 8001):**
+  * Windows PowerShell:
+    ```powershell
+    $env:INSTANCE_ID="replica-1"; uvicorn web_service:app --port 8001
+    ```
+  * Linux / macOS / Bash:
+    ```bash
+    INSTANCE_ID=replica-1 uvicorn web_service:app --port 8001
+    ```
+
+* **Terminal 2 (Replica 2 — Port 8002):**
+  * Windows PowerShell:
+    ```powershell
+    $env:INSTANCE_ID="replica-2"; uvicorn web_service:app --port 8002
+    ```
+  * Linux / macOS / Bash:
+    ```bash
+    INSTANCE_ID=replica-2 uvicorn web_service:app --port 8002
+    ```
+
+* **Terminal 3 (Run Concurrent Load Test):**
+  ```bash
+  python load_test.py
+  ```
+
+* **Open API Docs in Browser:** `http://127.0.0.1:8001/docs`
+---
+
+## 🌐 REST API Endpoints
+
+Once a replica is running, interactive Swagger documentation is available at `http://127.0.0.1:8001/docs`.
+
+| Method | Endpoint | Description |
+| :--- | :--- | :--- |
+| `GET` | `/health` | Health check returning active `replica` instance ID |
+| `GET` | `/districts` | Aggregated NDVI, cloud fraction, and alert count for all 11 districts |
+| `GET` | `/districts/{district_name}` | Detailed summary and field-level alerts for a specific district |
+| `GET` | `/alerts?severity=HIGH` | List all crop stress alerts (optional filter: `MODERATE` or `HIGH`) |
+| `POST` | `/pipeline/run?workers=2` | Trigger a fresh hybrid pipeline execution |
+
+---
+
+## 📊 Performance Model Summary (Strong Scaling)
+
+Fixed workload of **1,760 tiles** ($t_{\text{tile}} = 0.015\text{ s}$, $T_{\text{serial}} = 26.40\text{ s}$, $f_p = 0.94$):
+
+| Nodes ($N$) | Total Workers | Serial Est. (s) | Predicted (s) | Speedup | Efficiency | Est. Cost (USD) |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | 4 | 26.40 | 7.87 | 3.39x | 84.75% | $0.0019 |
+| 2 | 8 | 26.40 | 4.82 | 5.63x | 70.42% | $0.0023 |
+| **4** | **16** | **26.40** | **3.31** | **8.42x** | **52.63%** | **$0.0031** |
+| 8 | 32 | 26.40 | 2.57 | 11.19x | 34.97% | $0.0049 |
+
+---
+
+
+## 📄 Ethics, Sustainability & Future Work
+* **Agricultural Safety:** Cloud-cover suppression ($\le 70\%$) and dual-tier alert severity (`MODERATE` / `HIGH`) reduce false stress alerts and prevent unnecessary fertilizer or pesticide application.
+* **Energy Efficiency:** Operating at the 4-node scaling knee point minimizes wasted cluster compute hours.
+* **Future Work:** Ingest real Copernicus Sentinel-2 GeoTIFF imagery via Rasterio, accelerate NDVI kernels on GPUs using CuPy/CUDA, and deploy containerized API replicas behind an NGINX load balancer.
