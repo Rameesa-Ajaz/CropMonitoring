@@ -1,0 +1,7 @@
+numpy>=1.26.0
+pandas>=2.1.0
+fastapi>=0.110.0
+uvicorn>=0.29.0
+requests>=2.31.0
+# Optional (install if MPI is available on Linux/WSL/cluster):
+# mpi4py>=3.1.5
