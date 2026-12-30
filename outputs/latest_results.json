@@ -1,0 +1,6653 @@
+{
+  "mode": "hybrid_mpi_multiprocess",
+  "ranks": 1,
+  "elapsed_sec": 39.8358,
+  "district_summaries": {
+    "Multan": {
+      "district": "Multan",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.46217,
+      "avg_cloud_fraction": 0.24014,
+      "alert_count": 5
+    },
+    "Bahawalpur": {
+      "district": "Bahawalpur",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.47094,
+      "avg_cloud_fraction": 0.1343,
+      "alert_count": 3
+    },
+    "Rahim Yar Khan": {
+      "district": "Rahim Yar Khan",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.47207,
+      "avg_cloud_fraction": 0.26131,
+      "alert_count": 3
+    },
+    "Lodhran": {
+      "district": "Lodhran",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.48461,
+      "avg_cloud_fraction": 0.16792,
+      "alert_count": 0
+    },
+    "Vehari": {
+      "district": "Vehari",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.4757,
+      "avg_cloud_fraction": 0.19955,
+      "alert_count": 2
+    },
+    "Khanewal": {
+      "district": "Khanewal",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.46137,
+      "avg_cloud_fraction": 0.14769,
+      "alert_count": 5
+    },
+    "Muzaffargarh": {
+      "district": "Muzaffargarh",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.47035,
+      "avg_cloud_fraction": 0.18275,
+      "alert_count": 3
+    },
+    "Dera Ghazi Khan": {
+      "district": "Dera Ghazi Khan",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.47511,
+      "avg_cloud_fraction": 0.17636,
+      "alert_count": 2
+    },
+    "Rajanpur": {
+      "district": "Rajanpur",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.47568,
+      "avg_cloud_fraction": 0.15752,
+      "alert_count": 2
+    },
+    "Layyah": {
+      "district": "Layyah",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.4846,
+      "avg_cloud_fraction": 0.24288,
+      "alert_count": 0
+    },
+    "Bahawalnagar": {
+      "district": "Bahawalnagar",
+      "tiles_processed": 8,
+      "avg_ndvi": 0.4764,
+      "avg_cloud_fraction": 0.20759,
+      "alert_count": 2
+    }
+  },
+  "alerts": [
+    {
+      "district": "Multan",
+      "tile_id": 0,
+      "field_id": 7,
+      "mean_ndvi": 0.0808,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Multan",
+      "tile_id": 3,
+      "field_id": 4,
+      "mean_ndvi": 0.12807,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Multan",
+      "tile_id": 5,
+      "field_id": 6,
+      "mean_ndvi": 0.18002,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Multan",
+      "tile_id": 6,
+      "field_id": 4,
+      "mean_ndvi": 0.1062,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Multan",
+      "tile_id": 7,
+      "field_id": 1,
+      "mean_ndvi": 0.09062,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Bahawalpur",
+      "tile_id": 0,
+      "field_id": 9,
+      "mean_ndvi": 0.07104,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Bahawalpur",
+      "tile_id": 2,
+      "field_id": 5,
+      "mean_ndvi": 0.17933,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Bahawalpur",
+      "tile_id": 7,
+      "field_id": 2,
+      "mean_ndvi": 0.092,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Rahim Yar Khan",
+      "tile_id": 0,
+      "field_id": 6,
+      "mean_ndvi": 0.16058,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Rahim Yar Khan",
+      "tile_id": 5,
+      "field_id": 3,
+      "mean_ndvi": 0.13434,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Rahim Yar Khan",
+      "tile_id": 7,
+      "field_id": 7,
+      "mean_ndvi": 0.12005,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Vehari",
+      "tile_id": 5,
+      "field_id": 1,
+      "mean_ndvi": 0.09845,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Vehari",
+      "tile_id": 7,
+      "field_id": 3,
+      "mean_ndvi": 0.12621,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Khanewal",
+      "tile_id": 0,
+      "field_id": 3,
+      "mean_ndvi": 0.18317,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Khanewal",
+      "tile_id": 1,
+      "field_id": 4,
+      "mean_ndvi": 0.0798,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Khanewal",
+      "tile_id": 2,
+      "field_id": 5,
+      "mean_ndvi": 0.07052,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Khanewal",
+      "tile_id": 5,
+      "field_id": 7,
+      "mean_ndvi": 0.10589,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Khanewal",
+      "tile_id": 6,
+      "field_id": 6,
+      "mean_ndvi": 0.13347,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Muzaffargarh",
+      "tile_id": 3,
+      "field_id": 5,
+      "mean_ndvi": 0.11999,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Muzaffargarh",
+      "tile_id": 4,
+      "field_id": 4,
+      "mean_ndvi": 0.12307,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Muzaffargarh",
+      "tile_id": 6,
+      "field_id": 1,
+      "mean_ndvi": 0.09271,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Dera Ghazi Khan",
+      "tile_id": 4,
+      "field_id": 5,
+      "mean_ndvi": 0.10387,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Dera Ghazi Khan",
+      "tile_id": 6,
+      "field_id": 8,
+      "mean_ndvi": 0.08254,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Rajanpur",
+      "tile_id": 2,
+      "field_id": 9,
+      "mean_ndvi": 0.13959,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Rajanpur",
+      "tile_id": 6,
+      "field_id": 4,
+      "mean_ndvi": 0.10874,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Bahawalnagar",
+      "tile_id": 3,
+      "field_id": 4,
+      "mean_ndvi": 0.17635,
+      "severity": "HIGH"
+    },
+    {
+      "district": "Bahawalnagar",
+      "tile_id": 7,
+      "field_id": 4,
+      "mean_ndvi": 0.11209,
+      "severity": "HIGH"
+    }
+  ],
+  "tile_results": [
+    {
+      "task_id": "Bahawalnagar::tile_0",
+      "district": "Bahawalnagar",
+      "tile_id": 0,
+      "cloud_fraction": 0.21504,
+      "mean_ndvi": 0.48523,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5232,
+          "mean_ndvi": 0.4841,
+          "min_ndvi": -0.16408
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5111,
+          "mean_ndvi": 0.48451,
+          "min_ndvi": -0.16939
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5100,
+          "mean_ndvi": 0.48506,
+          "min_ndvi": -0.17677
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5114,
+          "mean_ndvi": 0.48409,
+          "min_ndvi": -0.18233
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5120,
+          "mean_ndvi": 0.48539,
+          "min_ndvi": -0.16967
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5168,
+          "mean_ndvi": 0.48466,
+          "min_ndvi": -0.18575
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5097,
+          "mean_ndvi": 0.48885,
+          "min_ndvi": -0.16698
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5163,
+          "mean_ndvi": 0.48536,
+          "min_ndvi": -0.18202
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5163,
+          "mean_ndvi": 0.48594,
+          "min_ndvi": -0.17804
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5175,
+          "mean_ndvi": 0.48439,
+          "min_ndvi": -0.16155
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalnagar::tile_1",
+      "district": "Bahawalnagar",
+      "tile_id": 1,
+      "cloud_fraction": 0.21794,
+      "mean_ndvi": 0.48555,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5245,
+          "mean_ndvi": 0.4834,
+          "min_ndvi": -0.17793
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5111,
+          "mean_ndvi": 0.48413,
+          "min_ndvi": -0.16705
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5085,
+          "mean_ndvi": 0.4866,
+          "min_ndvi": -0.18541
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5157,
+          "mean_ndvi": 0.48759,
+          "min_ndvi": -0.17648
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5106,
+          "mean_ndvi": 0.48497,
+          "min_ndvi": -0.17851
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5184,
+          "mean_ndvi": 0.48516,
+          "min_ndvi": -0.17529
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5138,
+          "mean_ndvi": 0.49089,
+          "min_ndvi": -0.17022
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5077,
+          "mean_ndvi": 0.48225,
+          "min_ndvi": -0.17903
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5075,
+          "mean_ndvi": 0.48541,
+          "min_ndvi": -0.1635
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5075,
+          "mean_ndvi": 0.48511,
+          "min_ndvi": -0.16265
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalnagar::tile_2",
+      "district": "Bahawalnagar",
+      "tile_id": 2,
+      "cloud_fraction": 0.29128,
+      "mean_ndvi": 0.4837,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4716,
+          "mean_ndvi": 0.48473,
+          "min_ndvi": -0.17232
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4589,
+          "mean_ndvi": 0.48366,
+          "min_ndvi": -0.16724
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4673,
+          "mean_ndvi": 0.48765,
+          "min_ndvi": -0.17726
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4643,
+          "mean_ndvi": 0.48503,
+          "min_ndvi": -0.17634
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4629,
+          "mean_ndvi": 0.48418,
+          "min_ndvi": -0.17072
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4737,
+          "mean_ndvi": 0.48491,
+          "min_ndvi": -0.17909
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4593,
+          "mean_ndvi": 0.47452,
+          "min_ndvi": -0.17679
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4580,
+          "mean_ndvi": 0.48744,
+          "min_ndvi": -0.1813
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4645,
+          "mean_ndvi": 0.48585,
+          "min_ndvi": -0.16533
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4642,
+          "mean_ndvi": 0.47894,
+          "min_ndvi": -0.17329
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalnagar::tile_3",
+      "district": "Bahawalnagar",
+      "tile_id": 3,
+      "cloud_fraction": 0.16667,
+      "mean_ndvi": 0.45306,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5585,
+          "mean_ndvi": 0.48489,
+          "min_ndvi": -0.17823
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5410,
+          "mean_ndvi": 0.47944,
+          "min_ndvi": -0.1768
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5406,
+          "mean_ndvi": 0.4826,
+          "min_ndvi": -0.17194
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5414,
+          "mean_ndvi": 0.17635,
+          "min_ndvi": 0.17635
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5474,
+          "mean_ndvi": 0.48229,
+          "min_ndvi": -0.18294
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5578,
+          "mean_ndvi": 0.4873,
+          "min_ndvi": -0.18195
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5421,
+          "mean_ndvi": 0.48653,
+          "min_ndvi": -0.189
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5435,
+          "mean_ndvi": 0.48122,
+          "min_ndvi": -0.1758
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5456,
+          "mean_ndvi": 0.48065,
+          "min_ndvi": -0.183
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5434,
+          "mean_ndvi": 0.48653,
+          "min_ndvi": -0.17664
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Bahawalnagar",
+          "tile_id": 3,
+          "field_id": 4,
+          "mean_ndvi": 0.17635,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Bahawalnagar::tile_4",
+      "district": "Bahawalnagar",
+      "tile_id": 4,
+      "cloud_fraction": 0.16794,
+      "mean_ndvi": 0.48575,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5489,
+          "mean_ndvi": 0.48361,
+          "min_ndvi": -0.17609
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5408,
+          "mean_ndvi": 0.48614,
+          "min_ndvi": -0.18749
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5444,
+          "mean_ndvi": 0.48553,
+          "min_ndvi": -0.16604
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5414,
+          "mean_ndvi": 0.48828,
+          "min_ndvi": -0.17481
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5479,
+          "mean_ndvi": 0.48635,
+          "min_ndvi": -0.17934
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5493,
+          "mean_ndvi": 0.48849,
+          "min_ndvi": -0.1889
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5453,
+          "mean_ndvi": 0.48265,
+          "min_ndvi": -0.17216
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5480,
+          "mean_ndvi": 0.48692,
+          "min_ndvi": -0.17756
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5426,
+          "mean_ndvi": 0.48383,
+          "min_ndvi": -0.18279
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5444,
+          "mean_ndvi": 0.4857,
+          "min_ndvi": -0.18166
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalnagar::tile_5",
+      "district": "Bahawalnagar",
+      "tile_id": 5,
+      "cloud_fraction": 0.23607,
+      "mean_ndvi": 0.48469,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5031,
+          "mean_ndvi": 0.48081,
+          "min_ndvi": -0.18551
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5051,
+          "mean_ndvi": 0.485,
+          "min_ndvi": -0.17816
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4977,
+          "mean_ndvi": 0.48681,
+          "min_ndvi": -0.18208
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4973,
+          "mean_ndvi": 0.49066,
+          "min_ndvi": -0.17145
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4993,
+          "mean_ndvi": 0.48481,
+          "min_ndvi": -0.18245
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5032,
+          "mean_ndvi": 0.486,
+          "min_ndvi": -0.17606
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4973,
+          "mean_ndvi": 0.48412,
+          "min_ndvi": -0.18127
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5061,
+          "mean_ndvi": 0.4888,
+          "min_ndvi": -0.15957
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5011,
+          "mean_ndvi": 0.48207,
+          "min_ndvi": -0.17932
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4963,
+          "mean_ndvi": 0.47777,
+          "min_ndvi": -0.17526
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalnagar::tile_6",
+      "district": "Bahawalnagar",
+      "tile_id": 6,
+      "cloud_fraction": 0.11339,
+      "mean_ndvi": 0.48629,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5870,
+          "mean_ndvi": 0.4881,
+          "min_ndvi": -0.18615
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5754,
+          "mean_ndvi": 0.48476,
+          "min_ndvi": -0.18178
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5811,
+          "mean_ndvi": 0.49059,
+          "min_ndvi": -0.16718
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5804,
+          "mean_ndvi": 0.48899,
+          "min_ndvi": -0.18662
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5765,
+          "mean_ndvi": 0.48699,
+          "min_ndvi": -0.17318
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5894,
+          "mean_ndvi": 0.48193,
+          "min_ndvi": -0.16916
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5783,
+          "mean_ndvi": 0.48581,
+          "min_ndvi": -0.16881
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5825,
+          "mean_ndvi": 0.48379,
+          "min_ndvi": -0.17951
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5852,
+          "mean_ndvi": 0.48519,
+          "min_ndvi": -0.182
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5747,
+          "mean_ndvi": 0.48678,
+          "min_ndvi": -0.16864
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalnagar::tile_7",
+      "district": "Bahawalnagar",
+      "tile_id": 7,
+      "cloud_fraction": 0.25237,
+      "mean_ndvi": 0.44693,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4919,
+          "mean_ndvi": 0.48531,
+          "min_ndvi": -0.17855
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4842,
+          "mean_ndvi": 0.48191,
+          "min_ndvi": -0.18118
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4936,
+          "mean_ndvi": 0.49109,
+          "min_ndvi": -0.16343
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4896,
+          "mean_ndvi": 0.11209,
+          "min_ndvi": 0.11209
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4892,
+          "mean_ndvi": 0.48767,
+          "min_ndvi": -0.17062
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4945,
+          "mean_ndvi": 0.48073,
+          "min_ndvi": -0.17963
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4874,
+          "mean_ndvi": 0.48368,
+          "min_ndvi": -0.16645
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4905,
+          "mean_ndvi": 0.48296,
+          "min_ndvi": -0.17001
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4931,
+          "mean_ndvi": 0.48296,
+          "min_ndvi": -0.16564
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4857,
+          "mean_ndvi": 0.48053,
+          "min_ndvi": -0.17414
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Bahawalnagar",
+          "tile_id": 7,
+          "field_id": 4,
+          "mean_ndvi": 0.11209,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Bahawalpur::tile_0",
+      "district": "Bahawalpur",
+      "tile_id": 0,
+      "cloud_fraction": 0.10298,
+      "mean_ndvi": 0.44434,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5969,
+          "mean_ndvi": 0.48736,
+          "min_ndvi": -0.18111
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5879,
+          "mean_ndvi": 0.48976,
+          "min_ndvi": -0.18276
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5846,
+          "mean_ndvi": 0.48358,
+          "min_ndvi": -0.17698
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5833,
+          "mean_ndvi": 0.48396,
+          "min_ndvi": -0.17357
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5817,
+          "mean_ndvi": 0.48327,
+          "min_ndvi": -0.17047
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5978,
+          "mean_ndvi": 0.48303,
+          "min_ndvi": -0.18298
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5868,
+          "mean_ndvi": 0.48875,
+          "min_ndvi": -0.1766
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5856,
+          "mean_ndvi": 0.49144,
+          "min_ndvi": -0.18429
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5862,
+          "mean_ndvi": 0.07104,
+          "min_ndvi": 0.07068
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5879,
+          "mean_ndvi": 0.48003,
+          "min_ndvi": -0.18418
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Bahawalpur",
+          "tile_id": 0,
+          "field_id": 9,
+          "mean_ndvi": 0.07104,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Bahawalpur::tile_1",
+      "district": "Bahawalpur",
+      "tile_id": 1,
+      "cloud_fraction": 0.1329,
+      "mean_ndvi": 0.48475,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5740,
+          "mean_ndvi": 0.48077,
+          "min_ndvi": -0.1712
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5711,
+          "mean_ndvi": 0.4884,
+          "min_ndvi": -0.17407
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5636,
+          "mean_ndvi": 0.48439,
+          "min_ndvi": -0.18296
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5629,
+          "mean_ndvi": 0.48237,
+          "min_ndvi": -0.18148
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5669,
+          "mean_ndvi": 0.4851,
+          "min_ndvi": -0.18519
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5768,
+          "mean_ndvi": 0.48766,
+          "min_ndvi": -0.17431
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5660,
+          "mean_ndvi": 0.48155,
+          "min_ndvi": -0.18174
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5666,
+          "mean_ndvi": 0.48388,
+          "min_ndvi": -0.1658
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5680,
+          "mean_ndvi": 0.48672,
+          "min_ndvi": -0.16358
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5667,
+          "mean_ndvi": 0.48661,
+          "min_ndvi": -0.16505
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalpur::tile_2",
+      "district": "Bahawalpur",
+      "tile_id": 2,
+      "cloud_fraction": 0.10295,
+      "mean_ndvi": 0.45457,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6019,
+          "mean_ndvi": 0.48448,
+          "min_ndvi": -0.17402
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5871,
+          "mean_ndvi": 0.48739,
+          "min_ndvi": -0.15847
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5857,
+          "mean_ndvi": 0.48203,
+          "min_ndvi": -0.16832
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5852,
+          "mean_ndvi": 0.47997,
+          "min_ndvi": -0.18249
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5856,
+          "mean_ndvi": 0.17933,
+          "min_ndvi": 0.17933
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5910,
+          "mean_ndvi": 0.48692,
+          "min_ndvi": -0.18338
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5837,
+          "mean_ndvi": 0.48563,
+          "min_ndvi": -0.18323
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5863,
+          "mean_ndvi": 0.48571,
+          "min_ndvi": -0.15537
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5879,
+          "mean_ndvi": 0.48696,
+          "min_ndvi": -0.18348
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5845,
+          "mean_ndvi": 0.4861,
+          "min_ndvi": -0.18086
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Bahawalpur",
+          "tile_id": 2,
+          "field_id": 5,
+          "mean_ndvi": 0.17933,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Bahawalpur::tile_3",
+      "district": "Bahawalpur",
+      "tile_id": 3,
+      "cloud_fraction": 0.26688,
+      "mean_ndvi": 0.48233,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4863,
+          "mean_ndvi": 0.4863,
+          "min_ndvi": -0.1881
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4823,
+          "mean_ndvi": 0.48475,
+          "min_ndvi": -0.18055
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4821,
+          "mean_ndvi": 0.47767,
+          "min_ndvi": -0.18255
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4778,
+          "mean_ndvi": 0.48041,
+          "min_ndvi": -0.17494
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4784,
+          "mean_ndvi": 0.48411,
+          "min_ndvi": -0.16405
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4845,
+          "mean_ndvi": 0.48301,
+          "min_ndvi": -0.18485
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4777,
+          "mean_ndvi": 0.48236,
+          "min_ndvi": -0.17272
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4783,
+          "mean_ndvi": 0.48655,
+          "min_ndvi": -0.1681
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4764,
+          "mean_ndvi": 0.48341,
+          "min_ndvi": -0.18506
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4808,
+          "mean_ndvi": 0.47475,
+          "min_ndvi": -0.18525
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalpur::tile_4",
+      "district": "Bahawalpur",
+      "tile_id": 4,
+      "cloud_fraction": 0.09059,
+      "mean_ndvi": 0.48358,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6064,
+          "mean_ndvi": 0.48535,
+          "min_ndvi": -0.17202
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5962,
+          "mean_ndvi": 0.48648,
+          "min_ndvi": -0.18162
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5976,
+          "mean_ndvi": 0.47837,
+          "min_ndvi": -0.18247
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5908,
+          "mean_ndvi": 0.48464,
+          "min_ndvi": -0.17106
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5927,
+          "mean_ndvi": 0.47804,
+          "min_ndvi": -0.1818
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6022,
+          "mean_ndvi": 0.48692,
+          "min_ndvi": -0.18496
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5951,
+          "mean_ndvi": 0.48515,
+          "min_ndvi": -0.17996
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5918,
+          "mean_ndvi": 0.48898,
+          "min_ndvi": -0.1636
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5962,
+          "mean_ndvi": 0.48105,
+          "min_ndvi": -0.17967
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5909,
+          "mean_ndvi": 0.4808,
+          "min_ndvi": -0.17329
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalpur::tile_5",
+      "district": "Bahawalpur",
+      "tile_id": 5,
+      "cloud_fraction": 0.08835,
+      "mean_ndvi": 0.48559,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6061,
+          "mean_ndvi": 0.48595,
+          "min_ndvi": -0.18656
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5944,
+          "mean_ndvi": 0.48422,
+          "min_ndvi": -0.18819
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5924,
+          "mean_ndvi": 0.4893,
+          "min_ndvi": -0.18799
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5945,
+          "mean_ndvi": 0.48025,
+          "min_ndvi": -0.17469
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5939,
+          "mean_ndvi": 0.4844,
+          "min_ndvi": -0.17293
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6077,
+          "mean_ndvi": 0.48615,
+          "min_ndvi": -0.18452
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5980,
+          "mean_ndvi": 0.48711,
+          "min_ndvi": -0.16229
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5969,
+          "mean_ndvi": 0.48893,
+          "min_ndvi": -0.17354
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5933,
+          "mean_ndvi": 0.48867,
+          "min_ndvi": -0.16788
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5974,
+          "mean_ndvi": 0.48092,
+          "min_ndvi": -0.18575
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalpur::tile_6",
+      "district": "Bahawalpur",
+      "tile_id": 6,
+      "cloud_fraction": 0.05324,
+      "mean_ndvi": 0.48494,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6301,
+          "mean_ndvi": 0.48687,
+          "min_ndvi": -0.17837
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 6204,
+          "mean_ndvi": 0.47874,
+          "min_ndvi": -0.18042
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 6172,
+          "mean_ndvi": 0.48806,
+          "min_ndvi": -0.17116
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 6185,
+          "mean_ndvi": 0.48276,
+          "min_ndvi": -0.18181
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 6202,
+          "mean_ndvi": 0.48769,
+          "min_ndvi": -0.18727
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6305,
+          "mean_ndvi": 0.48565,
+          "min_ndvi": -0.16935
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 6155,
+          "mean_ndvi": 0.48278,
+          "min_ndvi": -0.17489
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 6174,
+          "mean_ndvi": 0.48768,
+          "min_ndvi": -0.187
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 6164,
+          "mean_ndvi": 0.4833,
+          "min_ndvi": -0.18045
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 6185,
+          "mean_ndvi": 0.48586,
+          "min_ndvi": -0.18488
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Bahawalpur::tile_7",
+      "district": "Bahawalpur",
+      "tile_id": 7,
+      "cloud_fraction": 0.23653,
+      "mean_ndvi": 0.44739,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5096,
+          "mean_ndvi": 0.48438,
+          "min_ndvi": -0.17525
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4983,
+          "mean_ndvi": 0.092,
+          "min_ndvi": 0.09195
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4940,
+          "mean_ndvi": 0.48909,
+          "min_ndvi": -0.18273
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5034,
+          "mean_ndvi": 0.48213,
+          "min_ndvi": -0.18803
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4970,
+          "mean_ndvi": 0.48568,
+          "min_ndvi": -0.18552
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5103,
+          "mean_ndvi": 0.49374,
+          "min_ndvi": -0.17564
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5017,
+          "mean_ndvi": 0.48411,
+          "min_ndvi": -0.17067
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4993,
+          "mean_ndvi": 0.49031,
+          "min_ndvi": -0.17759
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4977,
+          "mean_ndvi": 0.48695,
+          "min_ndvi": -0.16687
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4922,
+          "mean_ndvi": 0.48385,
+          "min_ndvi": -0.17082
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Bahawalpur",
+          "tile_id": 7,
+          "field_id": 2,
+          "mean_ndvi": 0.092,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Dera Ghazi Khan::tile_0",
+      "district": "Dera Ghazi Khan",
+      "tile_id": 0,
+      "cloud_fraction": 0.05972,
+      "mean_ndvi": 0.48475,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6301,
+          "mean_ndvi": 0.48624,
+          "min_ndvi": -0.18063
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 6135,
+          "mean_ndvi": 0.48345,
+          "min_ndvi": -0.1813
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 6150,
+          "mean_ndvi": 0.48325,
+          "min_ndvi": -0.18155
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 6098,
+          "mean_ndvi": 0.48241,
+          "min_ndvi": -0.16952
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 6155,
+          "mean_ndvi": 0.48669,
+          "min_ndvi": -0.18006
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6246,
+          "mean_ndvi": 0.48854,
+          "min_ndvi": -0.17387
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 6147,
+          "mean_ndvi": 0.48252,
+          "min_ndvi": -0.18086
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 6154,
+          "mean_ndvi": 0.48442,
+          "min_ndvi": -0.17909
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 6118,
+          "mean_ndvi": 0.48798,
+          "min_ndvi": -0.17021
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 6118,
+          "mean_ndvi": 0.48187,
+          "min_ndvi": -0.17331
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Dera Ghazi Khan::tile_1",
+      "district": "Dera Ghazi Khan",
+      "tile_id": 1,
+      "cloud_fraction": 0.1808,
+      "mean_ndvi": 0.48537,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5467,
+          "mean_ndvi": 0.47877,
+          "min_ndvi": -0.17725
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5388,
+          "mean_ndvi": 0.48185,
+          "min_ndvi": -0.1756
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5392,
+          "mean_ndvi": 0.49034,
+          "min_ndvi": -0.18379
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5357,
+          "mean_ndvi": 0.48511,
+          "min_ndvi": -0.17698
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5350,
+          "mean_ndvi": 0.48825,
+          "min_ndvi": -0.16253
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5386,
+          "mean_ndvi": 0.48791,
+          "min_ndvi": -0.17064
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5320,
+          "mean_ndvi": 0.48416,
+          "min_ndvi": -0.18425
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5350,
+          "mean_ndvi": 0.48702,
+          "min_ndvi": -0.18052
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5320,
+          "mean_ndvi": 0.4895,
+          "min_ndvi": -0.17184
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5357,
+          "mean_ndvi": 0.48092,
+          "min_ndvi": -0.16982
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Dera Ghazi Khan::tile_2",
+      "district": "Dera Ghazi Khan",
+      "tile_id": 2,
+      "cloud_fraction": 0.14558,
+      "mean_ndvi": 0.48556,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5709,
+          "mean_ndvi": 0.48899,
+          "min_ndvi": -0.17823
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5594,
+          "mean_ndvi": 0.48716,
+          "min_ndvi": -0.17932
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5544,
+          "mean_ndvi": 0.49222,
+          "min_ndvi": -0.16719
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5629,
+          "mean_ndvi": 0.48115,
+          "min_ndvi": -0.17198
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5566,
+          "mean_ndvi": 0.49057,
+          "min_ndvi": -0.18087
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5653,
+          "mean_ndvi": 0.48256,
+          "min_ndvi": -0.17326
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5629,
+          "mean_ndvi": 0.48011,
+          "min_ndvi": -0.17931
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5534,
+          "mean_ndvi": 0.4877,
+          "min_ndvi": -0.17855
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5549,
+          "mean_ndvi": 0.48006,
+          "min_ndvi": -0.18655
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5588,
+          "mean_ndvi": 0.48517,
+          "min_ndvi": -0.17917
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Dera Ghazi Khan::tile_3",
+      "district": "Dera Ghazi Khan",
+      "tile_id": 3,
+      "cloud_fraction": 0.12225,
+      "mean_ndvi": 0.48531,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5853,
+          "mean_ndvi": 0.48403,
+          "min_ndvi": -0.17775
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5724,
+          "mean_ndvi": 0.48732,
+          "min_ndvi": -0.18732
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5710,
+          "mean_ndvi": 0.48959,
+          "min_ndvi": -0.16734
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5752,
+          "mean_ndvi": 0.48492,
+          "min_ndvi": -0.18449
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5741,
+          "mean_ndvi": 0.48664,
+          "min_ndvi": -0.1787
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5874,
+          "mean_ndvi": 0.4854,
+          "min_ndvi": -0.18016
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5700,
+          "mean_ndvi": 0.48616,
+          "min_ndvi": -0.17973
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5723,
+          "mean_ndvi": 0.4817,
+          "min_ndvi": -0.17214
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5719,
+          "mean_ndvi": 0.48474,
+          "min_ndvi": -0.16643
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5728,
+          "mean_ndvi": 0.48261,
+          "min_ndvi": -0.17479
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Dera Ghazi Khan::tile_4",
+      "district": "Dera Ghazi Khan",
+      "tile_id": 4,
+      "cloud_fraction": 0.15576,
+      "mean_ndvi": 0.44737,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5624,
+          "mean_ndvi": 0.48514,
+          "min_ndvi": -0.1627
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5548,
+          "mean_ndvi": 0.48141,
+          "min_ndvi": -0.16702
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5518,
+          "mean_ndvi": 0.48754,
+          "min_ndvi": -0.18057
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5460,
+          "mean_ndvi": 0.48778,
+          "min_ndvi": -0.17379
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5560,
+          "mean_ndvi": 0.10387,
+          "min_ndvi": 0.10386
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5556,
+          "mean_ndvi": 0.48251,
+          "min_ndvi": -0.17727
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5494,
+          "mean_ndvi": 0.48714,
+          "min_ndvi": -0.18211
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5476,
+          "mean_ndvi": 0.48538,
+          "min_ndvi": -0.18353
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5558,
+          "mean_ndvi": 0.48938,
+          "min_ndvi": -0.18185
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5534,
+          "mean_ndvi": 0.48554,
+          "min_ndvi": -0.17362
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Dera Ghazi Khan",
+          "tile_id": 4,
+          "field_id": 5,
+          "mean_ndvi": 0.10387,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Dera Ghazi Khan::tile_5",
+      "district": "Dera Ghazi Khan",
+      "tile_id": 5,
+      "cloud_fraction": 0.32335,
+      "mean_ndvi": 0.48382,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4479,
+          "mean_ndvi": 0.48133,
+          "min_ndvi": -0.16127
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4455,
+          "mean_ndvi": 0.48459,
+          "min_ndvi": -0.1809
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4404,
+          "mean_ndvi": 0.47812,
+          "min_ndvi": -0.18553
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4489,
+          "mean_ndvi": 0.48205,
+          "min_ndvi": -0.14514
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4403,
+          "mean_ndvi": 0.48082,
+          "min_ndvi": -0.18605
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4459,
+          "mean_ndvi": 0.48288,
+          "min_ndvi": -0.17897
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4405,
+          "mean_ndvi": 0.48233,
+          "min_ndvi": -0.18295
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4397,
+          "mean_ndvi": 0.48357,
+          "min_ndvi": -0.16648
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4433,
+          "mean_ndvi": 0.49103,
+          "min_ndvi": -0.17218
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4421,
+          "mean_ndvi": 0.49148,
+          "min_ndvi": -0.18414
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Dera Ghazi Khan::tile_6",
+      "district": "Dera Ghazi Khan",
+      "tile_id": 6,
+      "cloud_fraction": 0.23888,
+      "mean_ndvi": 0.44525,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5108,
+          "mean_ndvi": 0.48708,
+          "min_ndvi": -0.17886
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4939,
+          "mean_ndvi": 0.48349,
+          "min_ndvi": -0.17851
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4972,
+          "mean_ndvi": 0.48574,
+          "min_ndvi": -0.17998
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4985,
+          "mean_ndvi": 0.48635,
+          "min_ndvi": -0.16921
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4915,
+          "mean_ndvi": 0.48867,
+          "min_ndvi": -0.16444
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5052,
+          "mean_ndvi": 0.48312,
+          "min_ndvi": -0.16564
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4935,
+          "mean_ndvi": 0.48719,
+          "min_ndvi": -0.18761
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4978,
+          "mean_ndvi": 0.08254,
+          "min_ndvi": 0.08237
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4979,
+          "mean_ndvi": 0.48466,
+          "min_ndvi": -0.1749
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5018,
+          "mean_ndvi": 0.48286,
+          "min_ndvi": -0.17774
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Dera Ghazi Khan",
+          "tile_id": 6,
+          "field_id": 8,
+          "mean_ndvi": 0.08254,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Dera Ghazi Khan::tile_7",
+      "district": "Dera Ghazi Khan",
+      "tile_id": 7,
+      "cloud_fraction": 0.18456,
+      "mean_ndvi": 0.48348,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5391,
+          "mean_ndvi": 0.48179,
+          "min_ndvi": -0.18638
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5297,
+          "mean_ndvi": 0.4846,
+          "min_ndvi": -0.17003
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5372,
+          "mean_ndvi": 0.48571,
+          "min_ndvi": -0.18746
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5317,
+          "mean_ndvi": 0.4853,
+          "min_ndvi": -0.18369
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5340,
+          "mean_ndvi": 0.47924,
+          "min_ndvi": -0.17587
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5396,
+          "mean_ndvi": 0.48325,
+          "min_ndvi": -0.18428
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5308,
+          "mean_ndvi": 0.4813,
+          "min_ndvi": -0.18414
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5333,
+          "mean_ndvi": 0.4848,
+          "min_ndvi": -0.17475
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5298,
+          "mean_ndvi": 0.4829,
+          "min_ndvi": -0.17287
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5389,
+          "mean_ndvi": 0.48586,
+          "min_ndvi": -0.18222
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Khanewal::tile_0",
+      "district": "Khanewal",
+      "tile_id": 0,
+      "cloud_fraction": 0.14569,
+      "mean_ndvi": 0.45528,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5715,
+          "mean_ndvi": 0.48662,
+          "min_ndvi": -0.17787
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5592,
+          "mean_ndvi": 0.48564,
+          "min_ndvi": -0.16939
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5538,
+          "mean_ndvi": 0.18317,
+          "min_ndvi": 0.18317
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5581,
+          "mean_ndvi": 0.48733,
+          "min_ndvi": -0.17191
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5607,
+          "mean_ndvi": 0.48686,
+          "min_ndvi": -0.168
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5672,
+          "mean_ndvi": 0.48489,
+          "min_ndvi": -0.17587
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5602,
+          "mean_ndvi": 0.48251,
+          "min_ndvi": -0.18298
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5548,
+          "mean_ndvi": 0.4885,
+          "min_ndvi": -0.18417
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5587,
+          "mean_ndvi": 0.47787,
+          "min_ndvi": -0.17526
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5546,
+          "mean_ndvi": 0.48615,
+          "min_ndvi": -0.17278
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Khanewal",
+          "tile_id": 0,
+          "field_id": 3,
+          "mean_ndvi": 0.18317,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Khanewal::tile_1",
+      "district": "Khanewal",
+      "tile_id": 1,
+      "cloud_fraction": 0.19359,
+      "mean_ndvi": 0.44386,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5351,
+          "mean_ndvi": 0.48203,
+          "min_ndvi": -0.17884
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5256,
+          "mean_ndvi": 0.47854,
+          "min_ndvi": -0.1666
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5295,
+          "mean_ndvi": 0.48428,
+          "min_ndvi": -0.18336
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5231,
+          "mean_ndvi": 0.0798,
+          "min_ndvi": 0.07959
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5254,
+          "mean_ndvi": 0.48636,
+          "min_ndvi": -0.17759
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5417,
+          "mean_ndvi": 0.48327,
+          "min_ndvi": -0.17082
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5281,
+          "mean_ndvi": 0.48682,
+          "min_ndvi": -0.18011
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5288,
+          "mean_ndvi": 0.48899,
+          "min_ndvi": -0.1707
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5252,
+          "mean_ndvi": 0.48051,
+          "min_ndvi": -0.1689
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5224,
+          "mean_ndvi": 0.48389,
+          "min_ndvi": -0.18096
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Khanewal",
+          "tile_id": 1,
+          "field_id": 4,
+          "mean_ndvi": 0.0798,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Khanewal::tile_2",
+      "district": "Khanewal",
+      "tile_id": 2,
+      "cloud_fraction": 0.10429,
+      "mean_ndvi": 0.44324,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5951,
+          "mean_ndvi": 0.4868,
+          "min_ndvi": -0.17845
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5874,
+          "mean_ndvi": 0.48226,
+          "min_ndvi": -0.17012
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5817,
+          "mean_ndvi": 0.48418,
+          "min_ndvi": -0.17018
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5825,
+          "mean_ndvi": 0.48211,
+          "min_ndvi": -0.17483
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5853,
+          "mean_ndvi": 0.07052,
+          "min_ndvi": 0.07012
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5982,
+          "mean_ndvi": 0.48381,
+          "min_ndvi": -0.17888
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5862,
+          "mean_ndvi": 0.48235,
+          "min_ndvi": -0.16277
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5836,
+          "mean_ndvi": 0.48731,
+          "min_ndvi": -0.18158
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5839,
+          "mean_ndvi": 0.48563,
+          "min_ndvi": -0.18013
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5862,
+          "mean_ndvi": 0.48618,
+          "min_ndvi": -0.16932
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Khanewal",
+          "tile_id": 2,
+          "field_id": 5,
+          "mean_ndvi": 0.07052,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Khanewal::tile_3",
+      "district": "Khanewal",
+      "tile_id": 3,
+      "cloud_fraction": 0.10117,
+      "mean_ndvi": 0.48606,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5998,
+          "mean_ndvi": 0.48463,
+          "min_ndvi": -0.15834
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5843,
+          "mean_ndvi": 0.48286,
+          "min_ndvi": -0.17313
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5903,
+          "mean_ndvi": 0.48116,
+          "min_ndvi": -0.1718
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5844,
+          "mean_ndvi": 0.49259,
+          "min_ndvi": -0.1635
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5857,
+          "mean_ndvi": 0.48869,
+          "min_ndvi": -0.15863
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5955,
+          "mean_ndvi": 0.48422,
+          "min_ndvi": -0.17698
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5855,
+          "mean_ndvi": 0.48642,
+          "min_ndvi": -0.1784
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5877,
+          "mean_ndvi": 0.48737,
+          "min_ndvi": -0.16714
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5896,
+          "mean_ndvi": 0.48589,
+          "min_ndvi": -0.18639
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5878,
+          "mean_ndvi": 0.4869,
+          "min_ndvi": -0.18226
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Khanewal::tile_4",
+      "district": "Khanewal",
+      "tile_id": 4,
+      "cloud_fraction": 0.15382,
+      "mean_ndvi": 0.48435,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5592,
+          "mean_ndvi": 0.48146,
+          "min_ndvi": -0.17994
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5561,
+          "mean_ndvi": 0.48821,
+          "min_ndvi": -0.1794
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5506,
+          "mean_ndvi": 0.48964,
+          "min_ndvi": -0.18486
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5553,
+          "mean_ndvi": 0.48568,
+          "min_ndvi": -0.16741
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5521,
+          "mean_ndvi": 0.47786,
+          "min_ndvi": -0.18555
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5650,
+          "mean_ndvi": 0.48323,
+          "min_ndvi": -0.18617
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5469,
+          "mean_ndvi": 0.48896,
+          "min_ndvi": -0.15942
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5569,
+          "mean_ndvi": 0.48253,
+          "min_ndvi": -0.17614
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5512,
+          "mean_ndvi": 0.48498,
+          "min_ndvi": -0.17329
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5522,
+          "mean_ndvi": 0.48104,
+          "min_ndvi": -0.1675
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Khanewal::tile_5",
+      "district": "Khanewal",
+      "tile_id": 5,
+      "cloud_fraction": 0.30191,
+      "mean_ndvi": 0.44553,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4616,
+          "mean_ndvi": 0.48114,
+          "min_ndvi": -0.17607
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4580,
+          "mean_ndvi": 0.47958,
+          "min_ndvi": -0.17889
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4525,
+          "mean_ndvi": 0.48671,
+          "min_ndvi": -0.17795
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4560,
+          "mean_ndvi": 0.48213,
+          "min_ndvi": -0.16475
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4565,
+          "mean_ndvi": 0.48646,
+          "min_ndvi": -0.17811
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4625,
+          "mean_ndvi": 0.48667,
+          "min_ndvi": -0.15218
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4614,
+          "mean_ndvi": 0.10589,
+          "min_ndvi": 0.10588
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4534,
+          "mean_ndvi": 0.48273,
+          "min_ndvi": -0.18204
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4573,
+          "mean_ndvi": 0.48436,
+          "min_ndvi": -0.17921
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4558,
+          "mean_ndvi": 0.48284,
+          "min_ndvi": -0.17979
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Khanewal",
+          "tile_id": 5,
+          "field_id": 7,
+          "mean_ndvi": 0.10589,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Khanewal::tile_6",
+      "district": "Khanewal",
+      "tile_id": 6,
+      "cloud_fraction": 0.12697,
+      "mean_ndvi": 0.44899,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5820,
+          "mean_ndvi": 0.48163,
+          "min_ndvi": -0.18419
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5736,
+          "mean_ndvi": 0.48701,
+          "min_ndvi": -0.17745
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5707,
+          "mean_ndvi": 0.48317,
+          "min_ndvi": -0.18347
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5700,
+          "mean_ndvi": 0.48259,
+          "min_ndvi": -0.16859
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5702,
+          "mean_ndvi": 0.48098,
+          "min_ndvi": -0.18177
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5746,
+          "mean_ndvi": 0.13347,
+          "min_ndvi": 0.13347
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5704,
+          "mean_ndvi": 0.4848,
+          "min_ndvi": -0.17377
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5702,
+          "mean_ndvi": 0.48887,
+          "min_ndvi": -0.18413
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5702,
+          "mean_ndvi": 0.48444,
+          "min_ndvi": -0.16707
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5696,
+          "mean_ndvi": 0.48451,
+          "min_ndvi": -0.16165
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Khanewal",
+          "tile_id": 6,
+          "field_id": 6,
+          "mean_ndvi": 0.13347,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Khanewal::tile_7",
+      "district": "Khanewal",
+      "tile_id": 7,
+      "cloud_fraction": 0.05406,
+      "mean_ndvi": 0.48367,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6282,
+          "mean_ndvi": 0.47793,
+          "min_ndvi": -0.16692
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 6182,
+          "mean_ndvi": 0.48482,
+          "min_ndvi": -0.17037
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 6152,
+          "mean_ndvi": 0.48613,
+          "min_ndvi": -0.18251
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 6194,
+          "mean_ndvi": 0.4829,
+          "min_ndvi": -0.18781
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 6147,
+          "mean_ndvi": 0.48455,
+          "min_ndvi": -0.17503
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6296,
+          "mean_ndvi": 0.48834,
+          "min_ndvi": -0.17956
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 6183,
+          "mean_ndvi": 0.48202,
+          "min_ndvi": -0.17631
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 6167,
+          "mean_ndvi": 0.48566,
+          "min_ndvi": -0.16628
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 6184,
+          "mean_ndvi": 0.48421,
+          "min_ndvi": -0.17448
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 6206,
+          "mean_ndvi": 0.48018,
+          "min_ndvi": -0.1723
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Layyah::tile_0",
+      "district": "Layyah",
+      "tile_id": 0,
+      "cloud_fraction": 0.05853,
+      "mean_ndvi": 0.48484,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6308,
+          "mean_ndvi": 0.4858,
+          "min_ndvi": -0.1572
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 6164,
+          "mean_ndvi": 0.48659,
+          "min_ndvi": -0.18186
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 6162,
+          "mean_ndvi": 0.47952,
+          "min_ndvi": -0.18254
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 6131,
+          "mean_ndvi": 0.49037,
+          "min_ndvi": -0.17664
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 6120,
+          "mean_ndvi": 0.48234,
+          "min_ndvi": -0.18155
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6236,
+          "mean_ndvi": 0.48223,
+          "min_ndvi": -0.17349
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 6129,
+          "mean_ndvi": 0.4852,
+          "min_ndvi": -0.17575
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 6110,
+          "mean_ndvi": 0.48154,
+          "min_ndvi": -0.18551
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 6189,
+          "mean_ndvi": 0.48882,
+          "min_ndvi": -0.18512
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 6151,
+          "mean_ndvi": 0.48594,
+          "min_ndvi": -0.17851
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Layyah::tile_1",
+      "district": "Layyah",
+      "tile_id": 1,
+      "cloud_fraction": 0.30344,
+      "mean_ndvi": 0.48571,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4607,
+          "mean_ndvi": 0.48253,
+          "min_ndvi": -0.17631
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4540,
+          "mean_ndvi": 0.48847,
+          "min_ndvi": -0.17854
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4547,
+          "mean_ndvi": 0.48494,
+          "min_ndvi": -0.17625
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4573,
+          "mean_ndvi": 0.4827,
+          "min_ndvi": -0.16848
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4577,
+          "mean_ndvi": 0.48724,
+          "min_ndvi": -0.17891
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4673,
+          "mean_ndvi": 0.48804,
+          "min_ndvi": -0.18841
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4521,
+          "mean_ndvi": 0.482,
+          "min_ndvi": -0.18422
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4591,
+          "mean_ndvi": 0.48606,
+          "min_ndvi": -0.18541
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4573,
+          "mean_ndvi": 0.48524,
+          "min_ndvi": -0.16972
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4448,
+          "mean_ndvi": 0.48997,
+          "min_ndvi": -0.18182
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Layyah::tile_2",
+      "district": "Layyah",
+      "tile_id": 2,
+      "cloud_fraction": 0.34412,
+      "mean_ndvi": 0.48483,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4418,
+          "mean_ndvi": 0.48353,
+          "min_ndvi": -0.16188
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4316,
+          "mean_ndvi": 0.47823,
+          "min_ndvi": -0.17641
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4250,
+          "mean_ndvi": 0.48771,
+          "min_ndvi": -0.15538
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4249,
+          "mean_ndvi": 0.48547,
+          "min_ndvi": -0.17475
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4282,
+          "mean_ndvi": 0.48438,
+          "min_ndvi": -0.17151
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4364,
+          "mean_ndvi": 0.48559,
+          "min_ndvi": -0.1656
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4297,
+          "mean_ndvi": 0.48171,
+          "min_ndvi": -0.1715
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4357,
+          "mean_ndvi": 0.48617,
+          "min_ndvi": -0.17784
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4230,
+          "mean_ndvi": 0.48904,
+          "min_ndvi": -0.1663
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4221,
+          "mean_ndvi": 0.48661,
+          "min_ndvi": -0.17652
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Layyah::tile_3",
+      "district": "Layyah",
+      "tile_id": 3,
+      "cloud_fraction": 0.31038,
+      "mean_ndvi": 0.48364,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4598,
+          "mean_ndvi": 0.48758,
+          "min_ndvi": -0.17104
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4489,
+          "mean_ndvi": 0.48082,
+          "min_ndvi": -0.17475
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4515,
+          "mean_ndvi": 0.48076,
+          "min_ndvi": -0.1851
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4517,
+          "mean_ndvi": 0.48152,
+          "min_ndvi": -0.18763
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4413,
+          "mean_ndvi": 0.48595,
+          "min_ndvi": -0.17067
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4643,
+          "mean_ndvi": 0.48034,
+          "min_ndvi": -0.17006
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4513,
+          "mean_ndvi": 0.4867,
+          "min_ndvi": -0.16012
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4527,
+          "mean_ndvi": 0.4849,
+          "min_ndvi": -0.16559
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4505,
+          "mean_ndvi": 0.48564,
+          "min_ndvi": -0.17005
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4475,
+          "mean_ndvi": 0.48229,
+          "min_ndvi": -0.17399
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Layyah::tile_4",
+      "district": "Layyah",
+      "tile_id": 4,
+      "cloud_fraction": 0.10216,
+      "mean_ndvi": 0.48427,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5983,
+          "mean_ndvi": 0.48099,
+          "min_ndvi": -0.17396
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5895,
+          "mean_ndvi": 0.48731,
+          "min_ndvi": -0.18823
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5865,
+          "mean_ndvi": 0.48256,
+          "min_ndvi": -0.17738
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5860,
+          "mean_ndvi": 0.48894,
+          "min_ndvi": -0.16241
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5852,
+          "mean_ndvi": 0.4828,
+          "min_ndvi": -0.15857
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5992,
+          "mean_ndvi": 0.4822,
+          "min_ndvi": -0.16316
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5855,
+          "mean_ndvi": 0.48062,
+          "min_ndvi": -0.17313
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5849,
+          "mean_ndvi": 0.48752,
+          "min_ndvi": -0.17419
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5856,
+          "mean_ndvi": 0.4876,
+          "min_ndvi": -0.17468
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5834,
+          "mean_ndvi": 0.48229,
+          "min_ndvi": -0.17924
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Layyah::tile_5",
+      "district": "Layyah",
+      "tile_id": 5,
+      "cloud_fraction": 0.3161,
+      "mean_ndvi": 0.48522,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4535,
+          "mean_ndvi": 0.48432,
+          "min_ndvi": -0.17377
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4451,
+          "mean_ndvi": 0.48379,
+          "min_ndvi": -0.17074
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4421,
+          "mean_ndvi": 0.48741,
+          "min_ndvi": -0.18524
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4527,
+          "mean_ndvi": 0.48286,
+          "min_ndvi": -0.18478
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4492,
+          "mean_ndvi": 0.48851,
+          "min_ndvi": -0.17355
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4512,
+          "mean_ndvi": 0.48074,
+          "min_ndvi": -0.16822
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4432,
+          "mean_ndvi": 0.48978,
+          "min_ndvi": -0.18169
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4502,
+          "mean_ndvi": 0.48235,
+          "min_ndvi": -0.18019
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4436,
+          "mean_ndvi": 0.48802,
+          "min_ndvi": -0.17952
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4512,
+          "mean_ndvi": 0.4846,
+          "min_ndvi": -0.15133
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Layyah::tile_6",
+      "district": "Layyah",
+      "tile_id": 6,
+      "cloud_fraction": 0.21059,
+      "mean_ndvi": 0.48529,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5180,
+          "mean_ndvi": 0.48372,
+          "min_ndvi": -0.15564
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5138,
+          "mean_ndvi": 0.4925,
+          "min_ndvi": -0.17794
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5252,
+          "mean_ndvi": 0.48536,
+          "min_ndvi": -0.1722
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5136,
+          "mean_ndvi": 0.48047,
+          "min_ndvi": -0.17235
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5192,
+          "mean_ndvi": 0.4822,
+          "min_ndvi": -0.18551
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5178,
+          "mean_ndvi": 0.48798,
+          "min_ndvi": -0.17227
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5152,
+          "mean_ndvi": 0.48564,
+          "min_ndvi": -0.18046
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5179,
+          "mean_ndvi": 0.48048,
+          "min_ndvi": -0.17232
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5211,
+          "mean_ndvi": 0.48639,
+          "min_ndvi": -0.16418
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5117,
+          "mean_ndvi": 0.48822,
+          "min_ndvi": -0.18277
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Layyah::tile_7",
+      "district": "Layyah",
+      "tile_id": 7,
+      "cloud_fraction": 0.29774,
+      "mean_ndvi": 0.48304,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4678,
+          "mean_ndvi": 0.48707,
+          "min_ndvi": -0.17247
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4566,
+          "mean_ndvi": 0.48725,
+          "min_ndvi": -0.17757
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4578,
+          "mean_ndvi": 0.48486,
+          "min_ndvi": -0.18435
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4579,
+          "mean_ndvi": 0.48716,
+          "min_ndvi": -0.1831
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4614,
+          "mean_ndvi": 0.48093,
+          "min_ndvi": -0.17939
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4660,
+          "mean_ndvi": 0.48204,
+          "min_ndvi": -0.18689
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4591,
+          "mean_ndvi": 0.47763,
+          "min_ndvi": -0.16719
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4571,
+          "mean_ndvi": 0.48505,
+          "min_ndvi": -0.17747
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4597,
+          "mean_ndvi": 0.47798,
+          "min_ndvi": -0.17781
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4589,
+          "mean_ndvi": 0.48041,
+          "min_ndvi": -0.17415
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Lodhran::tile_0",
+      "district": "Lodhran",
+      "tile_id": 0,
+      "cloud_fraction": 0.08693,
+      "mean_ndvi": 0.4845,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6047,
+          "mean_ndvi": 0.48965,
+          "min_ndvi": -0.17296
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5966,
+          "mean_ndvi": 0.48256,
+          "min_ndvi": -0.18326
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5961,
+          "mean_ndvi": 0.48523,
+          "min_ndvi": -0.18628
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5991,
+          "mean_ndvi": 0.48685,
+          "min_ndvi": -0.17361
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5961,
+          "mean_ndvi": 0.48392,
+          "min_ndvi": -0.18369
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6039,
+          "mean_ndvi": 0.48637,
+          "min_ndvi": -0.17718
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5922,
+          "mean_ndvi": 0.48228,
+          "min_ndvi": -0.18485
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5970,
+          "mean_ndvi": 0.48276,
+          "min_ndvi": -0.18089
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5984,
+          "mean_ndvi": 0.48613,
+          "min_ndvi": -0.17303
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5998,
+          "mean_ndvi": 0.47915,
+          "min_ndvi": -0.18163
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Lodhran::tile_1",
+      "district": "Lodhran",
+      "tile_id": 1,
+      "cloud_fraction": 0.18089,
+      "mean_ndvi": 0.48517,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5431,
+          "mean_ndvi": 0.48413,
+          "min_ndvi": -0.17436
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5377,
+          "mean_ndvi": 0.48451,
+          "min_ndvi": -0.17385
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5293,
+          "mean_ndvi": 0.48428,
+          "min_ndvi": -0.17852
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5333,
+          "mean_ndvi": 0.48608,
+          "min_ndvi": -0.17015
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5317,
+          "mean_ndvi": 0.48711,
+          "min_ndvi": -0.16821
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5438,
+          "mean_ndvi": 0.48418,
+          "min_ndvi": -0.17275
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5384,
+          "mean_ndvi": 0.48741,
+          "min_ndvi": -0.16387
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5324,
+          "mean_ndvi": 0.48583,
+          "min_ndvi": -0.16469
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5423,
+          "mean_ndvi": 0.48285,
+          "min_ndvi": -0.17116
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5361,
+          "mean_ndvi": 0.48542,
+          "min_ndvi": -0.17346
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Lodhran::tile_2",
+      "district": "Lodhran",
+      "tile_id": 2,
+      "cloud_fraction": 0.11342,
+      "mean_ndvi": 0.4851,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5942,
+          "mean_ndvi": 0.4872,
+          "min_ndvi": -0.16318
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5791,
+          "mean_ndvi": 0.48358,
+          "min_ndvi": -0.17435
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5811,
+          "mean_ndvi": 0.48481,
+          "min_ndvi": -0.18045
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5825,
+          "mean_ndvi": 0.48283,
+          "min_ndvi": -0.1743
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5796,
+          "mean_ndvi": 0.48164,
+          "min_ndvi": -0.18212
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5909,
+          "mean_ndvi": 0.48676,
+          "min_ndvi": -0.17992
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5710,
+          "mean_ndvi": 0.4885,
+          "min_ndvi": -0.17383
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5815,
+          "mean_ndvi": 0.48273,
+          "min_ndvi": -0.1825
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5754,
+          "mean_ndvi": 0.48602,
+          "min_ndvi": -0.17121
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5750,
+          "mean_ndvi": 0.48692,
+          "min_ndvi": -0.17044
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Lodhran::tile_3",
+      "district": "Lodhran",
+      "tile_id": 3,
+      "cloud_fraction": 0.27209,
+      "mean_ndvi": 0.48372,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4861,
+          "mean_ndvi": 0.49106,
+          "min_ndvi": -0.17759
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4773,
+          "mean_ndvi": 0.48479,
+          "min_ndvi": -0.15951
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4686,
+          "mean_ndvi": 0.48206,
+          "min_ndvi": -0.17432
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4799,
+          "mean_ndvi": 0.48324,
+          "min_ndvi": -0.17225
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4812,
+          "mean_ndvi": 0.48178,
+          "min_ndvi": -0.16829
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4875,
+          "mean_ndvi": 0.48236,
+          "min_ndvi": -0.18167
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4698,
+          "mean_ndvi": 0.48351,
+          "min_ndvi": -0.17347
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4720,
+          "mean_ndvi": 0.48138,
+          "min_ndvi": -0.17667
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4754,
+          "mean_ndvi": 0.4834,
+          "min_ndvi": -0.16514
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4726,
+          "mean_ndvi": 0.48344,
+          "min_ndvi": -0.16986
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Lodhran::tile_4",
+      "district": "Lodhran",
+      "tile_id": 4,
+      "cloud_fraction": 0.26215,
+      "mean_ndvi": 0.48356,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4961,
+          "mean_ndvi": 0.48567,
+          "min_ndvi": -0.18227
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4801,
+          "mean_ndvi": 0.4818,
+          "min_ndvi": -0.17171
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4795,
+          "mean_ndvi": 0.47995,
+          "min_ndvi": -0.1837
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4814,
+          "mean_ndvi": 0.48259,
+          "min_ndvi": -0.18621
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4828,
+          "mean_ndvi": 0.4868,
+          "min_ndvi": -0.17446
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4914,
+          "mean_ndvi": 0.48168,
+          "min_ndvi": -0.17673
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4833,
+          "mean_ndvi": 0.48944,
+          "min_ndvi": -0.15719
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4814,
+          "mean_ndvi": 0.48466,
+          "min_ndvi": -0.1552
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4796,
+          "mean_ndvi": 0.48084,
+          "min_ndvi": -0.17899
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4800,
+          "mean_ndvi": 0.48207,
+          "min_ndvi": -0.1817
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Lodhran::tile_5",
+      "district": "Lodhran",
+      "tile_id": 5,
+      "cloud_fraction": 0.10789,
+      "mean_ndvi": 0.4852,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5945,
+          "mean_ndvi": 0.48709,
+          "min_ndvi": -0.18383
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5804,
+          "mean_ndvi": 0.4855,
+          "min_ndvi": -0.18228
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5835,
+          "mean_ndvi": 0.48369,
+          "min_ndvi": -0.17755
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5845,
+          "mean_ndvi": 0.4832,
+          "min_ndvi": -0.16698
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5826,
+          "mean_ndvi": 0.48629,
+          "min_ndvi": -0.18432
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5961,
+          "mean_ndvi": 0.4817,
+          "min_ndvi": -0.18786
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5818,
+          "mean_ndvi": 0.48666,
+          "min_ndvi": -0.16816
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5846,
+          "mean_ndvi": 0.4865,
+          "min_ndvi": -0.16052
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5795,
+          "mean_ndvi": 0.48352,
+          "min_ndvi": -0.17808
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5790,
+          "mean_ndvi": 0.48787,
+          "min_ndvi": -0.18196
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Lodhran::tile_6",
+      "district": "Lodhran",
+      "tile_id": 6,
+      "cloud_fraction": 0.10086,
+      "mean_ndvi": 0.48452,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5997,
+          "mean_ndvi": 0.48518,
+          "min_ndvi": -0.17476
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5851,
+          "mean_ndvi": 0.48671,
+          "min_ndvi": -0.18641
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5888,
+          "mean_ndvi": 0.48266,
+          "min_ndvi": -0.17782
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5853,
+          "mean_ndvi": 0.47835,
+          "min_ndvi": -0.16056
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5885,
+          "mean_ndvi": 0.4843,
+          "min_ndvi": -0.1834
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5997,
+          "mean_ndvi": 0.48462,
+          "min_ndvi": -0.17048
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5888,
+          "mean_ndvi": 0.4884,
+          "min_ndvi": -0.18342
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5851,
+          "mean_ndvi": 0.48404,
+          "min_ndvi": -0.18092
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5850,
+          "mean_ndvi": 0.48809,
+          "min_ndvi": -0.17957
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5866,
+          "mean_ndvi": 0.48282,
+          "min_ndvi": -0.18334
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Lodhran::tile_7",
+      "district": "Lodhran",
+      "tile_id": 7,
+      "cloud_fraction": 0.2191,
+      "mean_ndvi": 0.4851,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5227,
+          "mean_ndvi": 0.48993,
+          "min_ndvi": -0.17636
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5077,
+          "mean_ndvi": 0.48485,
+          "min_ndvi": -0.17667
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5117,
+          "mean_ndvi": 0.48635,
+          "min_ndvi": -0.15273
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5064,
+          "mean_ndvi": 0.48584,
+          "min_ndvi": -0.17269
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5099,
+          "mean_ndvi": 0.48128,
+          "min_ndvi": -0.18445
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5150,
+          "mean_ndvi": 0.4824,
+          "min_ndvi": -0.17177
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5083,
+          "mean_ndvi": 0.48447,
+          "min_ndvi": -0.16932
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5066,
+          "mean_ndvi": 0.48382,
+          "min_ndvi": -0.17228
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5159,
+          "mean_ndvi": 0.48522,
+          "min_ndvi": -0.17481
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5135,
+          "mean_ndvi": 0.48667,
+          "min_ndvi": -0.17788
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Multan::tile_0",
+      "district": "Multan",
+      "tile_id": 0,
+      "cloud_fraction": 0.27705,
+      "mean_ndvi": 0.44422,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4798,
+          "mean_ndvi": 0.48879,
+          "min_ndvi": -0.18576
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4726,
+          "mean_ndvi": 0.48143,
+          "min_ndvi": -0.17495
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4732,
+          "mean_ndvi": 0.48078,
+          "min_ndvi": -0.18488
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4732,
+          "mean_ndvi": 0.48153,
+          "min_ndvi": -0.17378
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4690,
+          "mean_ndvi": 0.48564,
+          "min_ndvi": -0.16837
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4850,
+          "mean_ndvi": 0.48347,
+          "min_ndvi": -0.17482
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4690,
+          "mean_ndvi": 0.0808,
+          "min_ndvi": 0.08061
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4723,
+          "mean_ndvi": 0.4832,
+          "min_ndvi": -0.17977
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4752,
+          "mean_ndvi": 0.48414,
+          "min_ndvi": -0.18065
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4686,
+          "mean_ndvi": 0.4883,
+          "min_ndvi": -0.15671
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Multan",
+          "tile_id": 0,
+          "field_id": 7,
+          "mean_ndvi": 0.0808,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Multan::tile_1",
+      "district": "Multan",
+      "tile_id": 1,
+      "cloud_fraction": 0.31584,
+      "mean_ndvi": 0.48404,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4509,
+          "mean_ndvi": 0.4828,
+          "min_ndvi": -0.17567
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4476,
+          "mean_ndvi": 0.48519,
+          "min_ndvi": -0.18714
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4404,
+          "mean_ndvi": 0.47779,
+          "min_ndvi": -0.17698
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4515,
+          "mean_ndvi": 0.48659,
+          "min_ndvi": -0.17551
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4454,
+          "mean_ndvi": 0.48809,
+          "min_ndvi": -0.16013
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4542,
+          "mean_ndvi": 0.48125,
+          "min_ndvi": -0.18493
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4442,
+          "mean_ndvi": 0.48689,
+          "min_ndvi": -0.17181
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4497,
+          "mean_ndvi": 0.48398,
+          "min_ndvi": -0.17585
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4449,
+          "mean_ndvi": 0.47895,
+          "min_ndvi": -0.17296
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4549,
+          "mean_ndvi": 0.48879,
+          "min_ndvi": -0.17955
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Multan::tile_2",
+      "district": "Multan",
+      "tile_id": 2,
+      "cloud_fraction": 0.23386,
+      "mean_ndvi": 0.48522,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5130,
+          "mean_ndvi": 0.48118,
+          "min_ndvi": -0.17867
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5019,
+          "mean_ndvi": 0.48411,
+          "min_ndvi": -0.16849
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4973,
+          "mean_ndvi": 0.48782,
+          "min_ndvi": -0.17138
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4990,
+          "mean_ndvi": 0.48919,
+          "min_ndvi": -0.17701
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5030,
+          "mean_ndvi": 0.48707,
+          "min_ndvi": -0.17823
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5073,
+          "mean_ndvi": 0.48453,
+          "min_ndvi": -0.18771
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4999,
+          "mean_ndvi": 0.48724,
+          "min_ndvi": -0.17771
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5025,
+          "mean_ndvi": 0.4821,
+          "min_ndvi": -0.16624
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4969,
+          "mean_ndvi": 0.48367,
+          "min_ndvi": -0.16868
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5002,
+          "mean_ndvi": 0.48538,
+          "min_ndvi": -0.17462
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Multan::tile_3",
+      "district": "Multan",
+      "tile_id": 3,
+      "cloud_fraction": 0.23477,
+      "mean_ndvi": 0.44976,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5039,
+          "mean_ndvi": 0.48428,
+          "min_ndvi": -0.18463
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5033,
+          "mean_ndvi": 0.48607,
+          "min_ndvi": -0.17683
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4978,
+          "mean_ndvi": 0.49242,
+          "min_ndvi": -0.16729
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5003,
+          "mean_ndvi": 0.12807,
+          "min_ndvi": 0.12807
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4994,
+          "mean_ndvi": 0.48149,
+          "min_ndvi": -0.18015
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5132,
+          "mean_ndvi": 0.49065,
+          "min_ndvi": -0.17839
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4971,
+          "mean_ndvi": 0.482,
+          "min_ndvi": -0.17601
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5026,
+          "mean_ndvi": 0.48544,
+          "min_ndvi": -0.17042
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5026,
+          "mean_ndvi": 0.4847,
+          "min_ndvi": -0.18468
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4948,
+          "mean_ndvi": 0.48145,
+          "min_ndvi": -0.17978
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Multan",
+          "tile_id": 3,
+          "field_id": 4,
+          "mean_ndvi": 0.12807,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Multan::tile_4",
+      "district": "Multan",
+      "tile_id": 4,
+      "cloud_fraction": 0.32153,
+      "mean_ndvi": 0.48547,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4567,
+          "mean_ndvi": 0.48531,
+          "min_ndvi": -0.17293
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4381,
+          "mean_ndvi": 0.4818,
+          "min_ndvi": -0.18026
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4425,
+          "mean_ndvi": 0.48609,
+          "min_ndvi": -0.18116
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4476,
+          "mean_ndvi": 0.49198,
+          "min_ndvi": -0.17015
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4409,
+          "mean_ndvi": 0.48486,
+          "min_ndvi": -0.18875
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4465,
+          "mean_ndvi": 0.48669,
+          "min_ndvi": -0.18234
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4523,
+          "mean_ndvi": 0.48793,
+          "min_ndvi": -0.18314
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4436,
+          "mean_ndvi": 0.47624,
+          "min_ndvi": -0.16385
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4400,
+          "mean_ndvi": 0.48785,
+          "min_ndvi": -0.15595
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4382,
+          "mean_ndvi": 0.48587,
+          "min_ndvi": -0.18069
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Multan::tile_5",
+      "district": "Multan",
+      "tile_id": 5,
+      "cloud_fraction": 0.28247,
+      "mean_ndvi": 0.45557,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4831,
+          "mean_ndvi": 0.48628,
+          "min_ndvi": -0.16138
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4696,
+          "mean_ndvi": 0.48715,
+          "min_ndvi": -0.17983
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4725,
+          "mean_ndvi": 0.48937,
+          "min_ndvi": -0.16698
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4644,
+          "mean_ndvi": 0.48425,
+          "min_ndvi": -0.17672
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4709,
+          "mean_ndvi": 0.4877,
+          "min_ndvi": -0.18002
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4765,
+          "mean_ndvi": 0.18002,
+          "min_ndvi": 0.18002
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4722,
+          "mean_ndvi": 0.4817,
+          "min_ndvi": -0.17897
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4645,
+          "mean_ndvi": 0.4856,
+          "min_ndvi": -0.17633
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4598,
+          "mean_ndvi": 0.4891,
+          "min_ndvi": -0.16949
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4689,
+          "mean_ndvi": 0.48868,
+          "min_ndvi": -0.18274
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Multan",
+          "tile_id": 5,
+          "field_id": 6,
+          "mean_ndvi": 0.18002,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Multan::tile_6",
+      "district": "Multan",
+      "tile_id": 6,
+      "cloud_fraction": 0.16435,
+      "mean_ndvi": 0.448,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5588,
+          "mean_ndvi": 0.48516,
+          "min_ndvi": -0.1793
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5486,
+          "mean_ndvi": 0.48524,
+          "min_ndvi": -0.18522
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5485,
+          "mean_ndvi": 0.48794,
+          "min_ndvi": -0.18059
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5422,
+          "mean_ndvi": 0.1062,
+          "min_ndvi": 0.10619
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5412,
+          "mean_ndvi": 0.48518,
+          "min_ndvi": -0.17689
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5603,
+          "mean_ndvi": 0.48547,
+          "min_ndvi": -0.17729
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5453,
+          "mean_ndvi": 0.47948,
+          "min_ndvi": -0.18595
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5397,
+          "mean_ndvi": 0.48364,
+          "min_ndvi": -0.17759
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5503,
+          "mean_ndvi": 0.48609,
+          "min_ndvi": -0.18314
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5416,
+          "mean_ndvi": 0.49185,
+          "min_ndvi": -0.16774
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Multan",
+          "tile_id": 6,
+          "field_id": 4,
+          "mean_ndvi": 0.1062,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Multan::tile_7",
+      "district": "Multan",
+      "tile_id": 7,
+      "cloud_fraction": 0.09123,
+      "mean_ndvi": 0.44508,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6063,
+          "mean_ndvi": 0.09062,
+          "min_ndvi": 0.09049
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5930,
+          "mean_ndvi": 0.48186,
+          "min_ndvi": -0.17411
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5966,
+          "mean_ndvi": 0.48959,
+          "min_ndvi": -0.18012
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5925,
+          "mean_ndvi": 0.48403,
+          "min_ndvi": -0.18414
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5896,
+          "mean_ndvi": 0.4826,
+          "min_ndvi": -0.17183
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6086,
+          "mean_ndvi": 0.48388,
+          "min_ndvi": -0.17722
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5951,
+          "mean_ndvi": 0.49018,
+          "min_ndvi": -0.17662
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5933,
+          "mean_ndvi": 0.48168,
+          "min_ndvi": -0.16124
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5946,
+          "mean_ndvi": 0.48727,
+          "min_ndvi": -0.16713
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5861,
+          "mean_ndvi": 0.48617,
+          "min_ndvi": -0.17928
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Multan",
+          "tile_id": 7,
+          "field_id": 1,
+          "mean_ndvi": 0.09062,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Muzaffargarh::tile_0",
+      "district": "Muzaffargarh",
+      "tile_id": 0,
+      "cloud_fraction": 0.19119,
+      "mean_ndvi": 0.4855,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5378,
+          "mean_ndvi": 0.48218,
+          "min_ndvi": -0.17486
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5268,
+          "mean_ndvi": 0.48592,
+          "min_ndvi": -0.17886
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5278,
+          "mean_ndvi": 0.48465,
+          "min_ndvi": -0.17481
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5270,
+          "mean_ndvi": 0.48576,
+          "min_ndvi": -0.16063
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5285,
+          "mean_ndvi": 0.48253,
+          "min_ndvi": -0.18491
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5357,
+          "mean_ndvi": 0.48588,
+          "min_ndvi": -0.17966
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5325,
+          "mean_ndvi": 0.48676,
+          "min_ndvi": -0.18281
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5301,
+          "mean_ndvi": 0.49174,
+          "min_ndvi": -0.17606
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5233,
+          "mean_ndvi": 0.48652,
+          "min_ndvi": -0.17294
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5311,
+          "mean_ndvi": 0.48313,
+          "min_ndvi": -0.17986
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Muzaffargarh::tile_1",
+      "district": "Muzaffargarh",
+      "tile_id": 1,
+      "cloud_fraction": 0.07217,
+      "mean_ndvi": 0.48266,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6187,
+          "mean_ndvi": 0.47941,
+          "min_ndvi": -0.18827
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 6044,
+          "mean_ndvi": 0.48203,
+          "min_ndvi": -0.17039
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 6065,
+          "mean_ndvi": 0.48248,
+          "min_ndvi": -0.16287
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 6006,
+          "mean_ndvi": 0.48314,
+          "min_ndvi": -0.1718
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 6058,
+          "mean_ndvi": 0.48503,
+          "min_ndvi": -0.16423
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6194,
+          "mean_ndvi": 0.48014,
+          "min_ndvi": -0.17633
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 6089,
+          "mean_ndvi": 0.47993,
+          "min_ndvi": -0.17809
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 6057,
+          "mean_ndvi": 0.487,
+          "min_ndvi": -0.17977
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 6065,
+          "mean_ndvi": 0.48295,
+          "min_ndvi": -0.17658
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 6041,
+          "mean_ndvi": 0.48464,
+          "min_ndvi": -0.17812
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Muzaffargarh::tile_2",
+      "district": "Muzaffargarh",
+      "tile_id": 2,
+      "cloud_fraction": 0.24699,
+      "mean_ndvi": 0.4857,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5002,
+          "mean_ndvi": 0.48171,
+          "min_ndvi": -0.17596
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4927,
+          "mean_ndvi": 0.48432,
+          "min_ndvi": -0.17226
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4939,
+          "mean_ndvi": 0.4861,
+          "min_ndvi": -0.15403
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4950,
+          "mean_ndvi": 0.48737,
+          "min_ndvi": -0.17769
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4910,
+          "mean_ndvi": 0.47873,
+          "min_ndvi": -0.17248
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4987,
+          "mean_ndvi": 0.48666,
+          "min_ndvi": -0.18767
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4921,
+          "mean_ndvi": 0.48852,
+          "min_ndvi": -0.17638
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4927,
+          "mean_ndvi": 0.48276,
+          "min_ndvi": -0.17075
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4895,
+          "mean_ndvi": 0.49337,
+          "min_ndvi": -0.1711
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4891,
+          "mean_ndvi": 0.48759,
+          "min_ndvi": -0.18355
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Muzaffargarh::tile_3",
+      "district": "Muzaffargarh",
+      "tile_id": 3,
+      "cloud_fraction": 0.11876,
+      "mean_ndvi": 0.44788,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5880,
+          "mean_ndvi": 0.48588,
+          "min_ndvi": -0.17304
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5718,
+          "mean_ndvi": 0.48048,
+          "min_ndvi": -0.17104
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5745,
+          "mean_ndvi": 0.48525,
+          "min_ndvi": -0.16176
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5771,
+          "mean_ndvi": 0.4842,
+          "min_ndvi": -0.17468
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5754,
+          "mean_ndvi": 0.11999,
+          "min_ndvi": 0.11999
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5852,
+          "mean_ndvi": 0.48491,
+          "min_ndvi": -0.16468
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5796,
+          "mean_ndvi": 0.47881,
+          "min_ndvi": -0.17343
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5739,
+          "mean_ndvi": 0.48639,
+          "min_ndvi": -0.18263
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5781,
+          "mean_ndvi": 0.488,
+          "min_ndvi": -0.184
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5717,
+          "mean_ndvi": 0.48354,
+          "min_ndvi": -0.1817
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Muzaffargarh",
+          "tile_id": 3,
+          "field_id": 5,
+          "mean_ndvi": 0.11999,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Muzaffargarh::tile_4",
+      "district": "Muzaffargarh",
+      "tile_id": 4,
+      "cloud_fraction": 0.10394,
+      "mean_ndvi": 0.44855,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5960,
+          "mean_ndvi": 0.48375,
+          "min_ndvi": -0.16656
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5863,
+          "mean_ndvi": 0.48202,
+          "min_ndvi": -0.1682
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5811,
+          "mean_ndvi": 0.48595,
+          "min_ndvi": -0.17435
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5863,
+          "mean_ndvi": 0.12307,
+          "min_ndvi": 0.12307
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5857,
+          "mean_ndvi": 0.48452,
+          "min_ndvi": -0.18018
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6007,
+          "mean_ndvi": 0.48734,
+          "min_ndvi": -0.17088
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5870,
+          "mean_ndvi": 0.48213,
+          "min_ndvi": -0.18417
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5823,
+          "mean_ndvi": 0.48369,
+          "min_ndvi": -0.18078
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5830,
+          "mean_ndvi": 0.48758,
+          "min_ndvi": -0.16997
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5840,
+          "mean_ndvi": 0.48487,
+          "min_ndvi": -0.18747
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Muzaffargarh",
+          "tile_id": 4,
+          "field_id": 4,
+          "mean_ndvi": 0.12307,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Muzaffargarh::tile_5",
+      "district": "Muzaffargarh",
+      "tile_id": 5,
+      "cloud_fraction": 0.34341,
+      "mean_ndvi": 0.48432,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4334,
+          "mean_ndvi": 0.48326,
+          "min_ndvi": -0.16135
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4330,
+          "mean_ndvi": 0.48784,
+          "min_ndvi": -0.16726
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4263,
+          "mean_ndvi": 0.47981,
+          "min_ndvi": -0.18471
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4350,
+          "mean_ndvi": 0.48934,
+          "min_ndvi": -0.16186
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4322,
+          "mean_ndvi": 0.48745,
+          "min_ndvi": -0.1786
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4334,
+          "mean_ndvi": 0.48179,
+          "min_ndvi": -0.18597
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4237,
+          "mean_ndvi": 0.48574,
+          "min_ndvi": -0.16013
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4277,
+          "mean_ndvi": 0.48768,
+          "min_ndvi": -0.17695
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4280,
+          "mean_ndvi": 0.48312,
+          "min_ndvi": -0.18748
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4303,
+          "mean_ndvi": 0.47709,
+          "min_ndvi": -0.17531
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Muzaffargarh::tile_6",
+      "district": "Muzaffargarh",
+      "tile_id": 6,
+      "cloud_fraction": 0.21489,
+      "mean_ndvi": 0.44534,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5261,
+          "mean_ndvi": 0.09271,
+          "min_ndvi": 0.09265
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5179,
+          "mean_ndvi": 0.48661,
+          "min_ndvi": -0.17927
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5113,
+          "mean_ndvi": 0.48849,
+          "min_ndvi": -0.18267
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5085,
+          "mean_ndvi": 0.47999,
+          "min_ndvi": -0.18165
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5070,
+          "mean_ndvi": 0.48378,
+          "min_ndvi": -0.17252
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5255,
+          "mean_ndvi": 0.48055,
+          "min_ndvi": -0.16634
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5155,
+          "mean_ndvi": 0.4885,
+          "min_ndvi": -0.18481
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5125,
+          "mean_ndvi": 0.49084,
+          "min_ndvi": -0.18481
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5095,
+          "mean_ndvi": 0.48661,
+          "min_ndvi": -0.18691
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5115,
+          "mean_ndvi": 0.48422,
+          "min_ndvi": -0.16644
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Muzaffargarh",
+          "tile_id": 6,
+          "field_id": 1,
+          "mean_ndvi": 0.09271,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Muzaffargarh::tile_7",
+      "district": "Muzaffargarh",
+      "tile_id": 7,
+      "cloud_fraction": 0.17062,
+      "mean_ndvi": 0.48281,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5522,
+          "mean_ndvi": 0.4821,
+          "min_ndvi": -0.18557
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5418,
+          "mean_ndvi": 0.48096,
+          "min_ndvi": -0.1833
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5425,
+          "mean_ndvi": 0.48848,
+          "min_ndvi": -0.1788
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5399,
+          "mean_ndvi": 0.48151,
+          "min_ndvi": -0.16886
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5435,
+          "mean_ndvi": 0.47981,
+          "min_ndvi": -0.18631
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5526,
+          "mean_ndvi": 0.47877,
+          "min_ndvi": -0.17894
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5439,
+          "mean_ndvi": 0.48089,
+          "min_ndvi": -0.18296
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5415,
+          "mean_ndvi": 0.48343,
+          "min_ndvi": -0.16941
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5387,
+          "mean_ndvi": 0.48633,
+          "min_ndvi": -0.17609
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5388,
+          "mean_ndvi": 0.48595,
+          "min_ndvi": -0.18222
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rahim Yar Khan::tile_0",
+      "district": "Rahim Yar Khan",
+      "tile_id": 0,
+      "cloud_fraction": 0.1795,
+      "mean_ndvi": 0.45103,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5411,
+          "mean_ndvi": 0.48628,
+          "min_ndvi": -0.1674
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5347,
+          "mean_ndvi": 0.48076,
+          "min_ndvi": -0.17965
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5426,
+          "mean_ndvi": 0.48413,
+          "min_ndvi": -0.17858
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5319,
+          "mean_ndvi": 0.48704,
+          "min_ndvi": -0.17934
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5389,
+          "mean_ndvi": 0.48387,
+          "min_ndvi": -0.17615
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5477,
+          "mean_ndvi": 0.16058,
+          "min_ndvi": 0.16058
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5345,
+          "mean_ndvi": 0.48605,
+          "min_ndvi": -0.17594
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5381,
+          "mean_ndvi": 0.48468,
+          "min_ndvi": -0.17529
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5323,
+          "mean_ndvi": 0.48633,
+          "min_ndvi": -0.18434
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5354,
+          "mean_ndvi": 0.47661,
+          "min_ndvi": -0.15283
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Rahim Yar Khan",
+          "tile_id": 0,
+          "field_id": 6,
+          "mean_ndvi": 0.16058,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Rahim Yar Khan::tile_1",
+      "district": "Rahim Yar Khan",
+      "tile_id": 1,
+      "cloud_fraction": 0.27962,
+      "mean_ndvi": 0.48403,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4792,
+          "mean_ndvi": 0.48093,
+          "min_ndvi": -0.18195
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4753,
+          "mean_ndvi": 0.48619,
+          "min_ndvi": -0.16777
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4672,
+          "mean_ndvi": 0.4843,
+          "min_ndvi": -0.17183
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4722,
+          "mean_ndvi": 0.48719,
+          "min_ndvi": -0.1798
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4667,
+          "mean_ndvi": 0.47852,
+          "min_ndvi": -0.17386
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4846,
+          "mean_ndvi": 0.48386,
+          "min_ndvi": -0.18318
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4657,
+          "mean_ndvi": 0.48418,
+          "min_ndvi": -0.16773
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4761,
+          "mean_ndvi": 0.48374,
+          "min_ndvi": -0.16796
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4713,
+          "mean_ndvi": 0.48536,
+          "min_ndvi": -0.17962
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4628,
+          "mean_ndvi": 0.48606,
+          "min_ndvi": -0.16675
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rahim Yar Khan::tile_2",
+      "district": "Rahim Yar Khan",
+      "tile_id": 2,
+      "cloud_fraction": 0.18037,
+      "mean_ndvi": 0.48509,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5461,
+          "mean_ndvi": 0.48714,
+          "min_ndvi": -0.18014
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5346,
+          "mean_ndvi": 0.4847,
+          "min_ndvi": -0.18128
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5359,
+          "mean_ndvi": 0.48136,
+          "min_ndvi": -0.16792
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5370,
+          "mean_ndvi": 0.48405,
+          "min_ndvi": -0.18086
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5369,
+          "mean_ndvi": 0.48036,
+          "min_ndvi": -0.17993
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5469,
+          "mean_ndvi": 0.48765,
+          "min_ndvi": -0.17324
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5332,
+          "mean_ndvi": 0.48384,
+          "min_ndvi": -0.18688
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5316,
+          "mean_ndvi": 0.48214,
+          "min_ndvi": -0.18037
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5295,
+          "mean_ndvi": 0.48882,
+          "min_ndvi": -0.17479
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5398,
+          "mean_ndvi": 0.49076,
+          "min_ndvi": -0.17241
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rahim Yar Khan::tile_3",
+      "district": "Rahim Yar Khan",
+      "tile_id": 3,
+      "cloud_fraction": 0.27805,
+      "mean_ndvi": 0.48601,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4824,
+          "mean_ndvi": 0.48612,
+          "min_ndvi": -0.16106
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4741,
+          "mean_ndvi": 0.4839,
+          "min_ndvi": -0.18168
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4700,
+          "mean_ndvi": 0.48675,
+          "min_ndvi": -0.17817
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4684,
+          "mean_ndvi": 0.4822,
+          "min_ndvi": -0.17147
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4694,
+          "mean_ndvi": 0.49153,
+          "min_ndvi": -0.18517
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4841,
+          "mean_ndvi": 0.48499,
+          "min_ndvi": -0.17494
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4723,
+          "mean_ndvi": 0.48747,
+          "min_ndvi": -0.18453
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4721,
+          "mean_ndvi": 0.48605,
+          "min_ndvi": -0.16374
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4704,
+          "mean_ndvi": 0.48358,
+          "min_ndvi": -0.16791
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4682,
+          "mean_ndvi": 0.48753,
+          "min_ndvi": -0.17752
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rahim Yar Khan::tile_4",
+      "district": "Rahim Yar Khan",
+      "tile_id": 4,
+      "cloud_fraction": 0.33809,
+      "mean_ndvi": 0.48736,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4367,
+          "mean_ndvi": 0.49122,
+          "min_ndvi": -0.1845
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4218,
+          "mean_ndvi": 0.48534,
+          "min_ndvi": -0.18022
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4291,
+          "mean_ndvi": 0.48974,
+          "min_ndvi": -0.17523
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4392,
+          "mean_ndvi": 0.48706,
+          "min_ndvi": -0.16799
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4296,
+          "mean_ndvi": 0.48706,
+          "min_ndvi": -0.17867
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4379,
+          "mean_ndvi": 0.48651,
+          "min_ndvi": -0.17279
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4356,
+          "mean_ndvi": 0.48567,
+          "min_ndvi": -0.17856
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4359,
+          "mean_ndvi": 0.48921,
+          "min_ndvi": -0.18217
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4330,
+          "mean_ndvi": 0.48536,
+          "min_ndvi": -0.18548
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4391,
+          "mean_ndvi": 0.48643,
+          "min_ndvi": -0.17804
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rahim Yar Khan::tile_5",
+      "district": "Rahim Yar Khan",
+      "tile_id": 5,
+      "cloud_fraction": 0.33659,
+      "mean_ndvi": 0.45146,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4425,
+          "mean_ndvi": 0.48746,
+          "min_ndvi": -0.17998
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4330,
+          "mean_ndvi": 0.48776,
+          "min_ndvi": -0.18271
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4333,
+          "mean_ndvi": 0.13434,
+          "min_ndvi": 0.13434
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4335,
+          "mean_ndvi": 0.48875,
+          "min_ndvi": -0.17366
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4351,
+          "mean_ndvi": 0.48177,
+          "min_ndvi": -0.15706
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4437,
+          "mean_ndvi": 0.49129,
+          "min_ndvi": -0.16578
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4311,
+          "mean_ndvi": 0.48237,
+          "min_ndvi": -0.15533
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4321,
+          "mean_ndvi": 0.48387,
+          "min_ndvi": -0.17237
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4321,
+          "mean_ndvi": 0.4891,
+          "min_ndvi": -0.18355
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4313,
+          "mean_ndvi": 0.48657,
+          "min_ndvi": -0.17497
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Rahim Yar Khan",
+          "tile_id": 5,
+          "field_id": 3,
+          "mean_ndvi": 0.13434,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Rahim Yar Khan::tile_6",
+      "district": "Rahim Yar Khan",
+      "tile_id": 6,
+      "cloud_fraction": 0.29018,
+      "mean_ndvi": 0.48272,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4660,
+          "mean_ndvi": 0.48188,
+          "min_ndvi": -0.17744
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4621,
+          "mean_ndvi": 0.47944,
+          "min_ndvi": -0.18669
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4689,
+          "mean_ndvi": 0.47636,
+          "min_ndvi": -0.1775
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4678,
+          "mean_ndvi": 0.48537,
+          "min_ndvi": -0.16802
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4603,
+          "mean_ndvi": 0.48624,
+          "min_ndvi": -0.14601
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4752,
+          "mean_ndvi": 0.48018,
+          "min_ndvi": -0.18605
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4556,
+          "mean_ndvi": 0.48911,
+          "min_ndvi": -0.1795
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4629,
+          "mean_ndvi": 0.48138,
+          "min_ndvi": -0.17737
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4661,
+          "mean_ndvi": 0.48178,
+          "min_ndvi": -0.17638
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4670,
+          "mean_ndvi": 0.48573,
+          "min_ndvi": -0.17528
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rahim Yar Khan::tile_7",
+      "district": "Rahim Yar Khan",
+      "tile_id": 7,
+      "cloud_fraction": 0.20811,
+      "mean_ndvi": 0.44884,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5193,
+          "mean_ndvi": 0.48403,
+          "min_ndvi": -0.17899
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5168,
+          "mean_ndvi": 0.48785,
+          "min_ndvi": -0.1583
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5183,
+          "mean_ndvi": 0.48389,
+          "min_ndvi": -0.18384
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5180,
+          "mean_ndvi": 0.48559,
+          "min_ndvi": -0.18255
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5184,
+          "mean_ndvi": 0.48054,
+          "min_ndvi": -0.17249
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5275,
+          "mean_ndvi": 0.48892,
+          "min_ndvi": -0.17769
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5160,
+          "mean_ndvi": 0.12005,
+          "min_ndvi": 0.12005
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5195,
+          "mean_ndvi": 0.48575,
+          "min_ndvi": -0.16864
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5178,
+          "mean_ndvi": 0.48248,
+          "min_ndvi": -0.16723
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5181,
+          "mean_ndvi": 0.48719,
+          "min_ndvi": -0.18277
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Rahim Yar Khan",
+          "tile_id": 7,
+          "field_id": 7,
+          "mean_ndvi": 0.12005,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Rajanpur::tile_0",
+      "district": "Rajanpur",
+      "tile_id": 0,
+      "cloud_fraction": 0.25563,
+      "mean_ndvi": 0.48448,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4912,
+          "mean_ndvi": 0.48302,
+          "min_ndvi": -0.17008
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4876,
+          "mean_ndvi": 0.48877,
+          "min_ndvi": -0.17338
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4837,
+          "mean_ndvi": 0.48367,
+          "min_ndvi": -0.18399
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4865,
+          "mean_ndvi": 0.48626,
+          "min_ndvi": -0.17976
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4845,
+          "mean_ndvi": 0.47855,
+          "min_ndvi": -0.1639
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4891,
+          "mean_ndvi": 0.48715,
+          "min_ndvi": -0.18084
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4899,
+          "mean_ndvi": 0.48701,
+          "min_ndvi": -0.164
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4868,
+          "mean_ndvi": 0.48578,
+          "min_ndvi": -0.16919
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4898,
+          "mean_ndvi": 0.4827,
+          "min_ndvi": -0.17381
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4892,
+          "mean_ndvi": 0.48187,
+          "min_ndvi": -0.15995
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rajanpur::tile_1",
+      "district": "Rajanpur",
+      "tile_id": 1,
+      "cloud_fraction": 0.32512,
+      "mean_ndvi": 0.48612,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4501,
+          "mean_ndvi": 0.48982,
+          "min_ndvi": -0.1797
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4358,
+          "mean_ndvi": 0.48375,
+          "min_ndvi": -0.17305
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4362,
+          "mean_ndvi": 0.49192,
+          "min_ndvi": -0.17221
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4423,
+          "mean_ndvi": 0.48663,
+          "min_ndvi": -0.16336
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4488,
+          "mean_ndvi": 0.48222,
+          "min_ndvi": -0.17936
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4440,
+          "mean_ndvi": 0.48854,
+          "min_ndvi": -0.16562
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4391,
+          "mean_ndvi": 0.48451,
+          "min_ndvi": -0.15136
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4399,
+          "mean_ndvi": 0.48302,
+          "min_ndvi": -0.17145
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4408,
+          "mean_ndvi": 0.48496,
+          "min_ndvi": -0.17409
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4459,
+          "mean_ndvi": 0.48579,
+          "min_ndvi": -0.17351
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rajanpur::tile_2",
+      "district": "Rajanpur",
+      "tile_id": 2,
+      "cloud_fraction": 0.14085,
+      "mean_ndvi": 0.45054,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5711,
+          "mean_ndvi": 0.483,
+          "min_ndvi": -0.18301
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5556,
+          "mean_ndvi": 0.48516,
+          "min_ndvi": -0.17297
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5627,
+          "mean_ndvi": 0.48281,
+          "min_ndvi": -0.18349
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5643,
+          "mean_ndvi": 0.48305,
+          "min_ndvi": -0.17837
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5594,
+          "mean_ndvi": 0.48599,
+          "min_ndvi": -0.15167
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5685,
+          "mean_ndvi": 0.48268,
+          "min_ndvi": -0.16591
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5613,
+          "mean_ndvi": 0.48922,
+          "min_ndvi": -0.16796
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5601,
+          "mean_ndvi": 0.48665,
+          "min_ndvi": -0.16308
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5623,
+          "mean_ndvi": 0.13959,
+          "min_ndvi": 0.13959
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5652,
+          "mean_ndvi": 0.48686,
+          "min_ndvi": -0.17845
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Rajanpur",
+          "tile_id": 2,
+          "field_id": 9,
+          "mean_ndvi": 0.13959,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Rajanpur::tile_3",
+      "district": "Rajanpur",
+      "tile_id": 3,
+      "cloud_fraction": 0.17363,
+      "mean_ndvi": 0.48446,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5494,
+          "mean_ndvi": 0.47916,
+          "min_ndvi": -0.17036
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5409,
+          "mean_ndvi": 0.48623,
+          "min_ndvi": -0.17369
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5392,
+          "mean_ndvi": 0.48351,
+          "min_ndvi": -0.17171
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5370,
+          "mean_ndvi": 0.48093,
+          "min_ndvi": -0.17474
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5399,
+          "mean_ndvi": 0.489,
+          "min_ndvi": -0.18192
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5514,
+          "mean_ndvi": 0.48658,
+          "min_ndvi": -0.17919
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5409,
+          "mean_ndvi": 0.48728,
+          "min_ndvi": -0.17021
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5390,
+          "mean_ndvi": 0.48273,
+          "min_ndvi": -0.17738
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5383,
+          "mean_ndvi": 0.48369,
+          "min_ndvi": -0.1725
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5397,
+          "mean_ndvi": 0.48554,
+          "min_ndvi": -0.18442
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rajanpur::tile_4",
+      "district": "Rajanpur",
+      "tile_id": 4,
+      "cloud_fraction": 0.12079,
+      "mean_ndvi": 0.48475,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5843,
+          "mean_ndvi": 0.48126,
+          "min_ndvi": -0.17088
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5747,
+          "mean_ndvi": 0.48684,
+          "min_ndvi": -0.1754
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5803,
+          "mean_ndvi": 0.48722,
+          "min_ndvi": -0.17615
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5721,
+          "mean_ndvi": 0.48247,
+          "min_ndvi": -0.17286
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5747,
+          "mean_ndvi": 0.48234,
+          "min_ndvi": -0.17701
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5855,
+          "mean_ndvi": 0.48625,
+          "min_ndvi": -0.18464
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5724,
+          "mean_ndvi": 0.48391,
+          "min_ndvi": -0.17157
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5742,
+          "mean_ndvi": 0.48289,
+          "min_ndvi": -0.18052
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5711,
+          "mean_ndvi": 0.48917,
+          "min_ndvi": -0.179
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5727,
+          "mean_ndvi": 0.48521,
+          "min_ndvi": -0.18573
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rajanpur::tile_5",
+      "district": "Rajanpur",
+      "tile_id": 5,
+      "cloud_fraction": 0.1057,
+      "mean_ndvi": 0.48423,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5960,
+          "mean_ndvi": 0.4801,
+          "min_ndvi": -0.16885
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5882,
+          "mean_ndvi": 0.48467,
+          "min_ndvi": -0.16455
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5801,
+          "mean_ndvi": 0.48511,
+          "min_ndvi": -0.17329
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5770,
+          "mean_ndvi": 0.48293,
+          "min_ndvi": -0.177
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5876,
+          "mean_ndvi": 0.48915,
+          "min_ndvi": -0.18041
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6002,
+          "mean_ndvi": 0.48065,
+          "min_ndvi": -0.16846
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5814,
+          "mean_ndvi": 0.48173,
+          "min_ndvi": -0.17993
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5852,
+          "mean_ndvi": 0.48575,
+          "min_ndvi": -0.18231
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5833,
+          "mean_ndvi": 0.48831,
+          "min_ndvi": -0.17309
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5819,
+          "mean_ndvi": 0.48407,
+          "min_ndvi": -0.18503
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Rajanpur::tile_6",
+      "district": "Rajanpur",
+      "tile_id": 6,
+      "cloud_fraction": 0.05815,
+      "mean_ndvi": 0.44688,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6275,
+          "mean_ndvi": 0.48558,
+          "min_ndvi": -0.17628
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 6141,
+          "mean_ndvi": 0.48363,
+          "min_ndvi": -0.17671
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 6164,
+          "mean_ndvi": 0.48356,
+          "min_ndvi": -0.17811
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 6148,
+          "mean_ndvi": 0.10874,
+          "min_ndvi": 0.10874
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 6119,
+          "mean_ndvi": 0.48413,
+          "min_ndvi": -0.1824
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6244,
+          "mean_ndvi": 0.48416,
+          "min_ndvi": -0.17788
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 6149,
+          "mean_ndvi": 0.48503,
+          "min_ndvi": -0.17109
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 6142,
+          "mean_ndvi": 0.48156,
+          "min_ndvi": -0.1839
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 6151,
+          "mean_ndvi": 0.48415,
+          "min_ndvi": -0.17462
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 6192,
+          "mean_ndvi": 0.48672,
+          "min_ndvi": -0.18311
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Rajanpur",
+          "tile_id": 6,
+          "field_id": 4,
+          "mean_ndvi": 0.10874,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Rajanpur::tile_7",
+      "district": "Rajanpur",
+      "tile_id": 7,
+      "cloud_fraction": 0.08032,
+      "mean_ndvi": 0.48394,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6139,
+          "mean_ndvi": 0.48157,
+          "min_ndvi": -0.17743
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 6012,
+          "mean_ndvi": 0.48332,
+          "min_ndvi": -0.18065
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 6002,
+          "mean_ndvi": 0.47995,
+          "min_ndvi": -0.17145
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5996,
+          "mean_ndvi": 0.48838,
+          "min_ndvi": -0.17873
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 6021,
+          "mean_ndvi": 0.47989,
+          "min_ndvi": -0.18103
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6137,
+          "mean_ndvi": 0.4852,
+          "min_ndvi": -0.16371
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5977,
+          "mean_ndvi": 0.48507,
+          "min_ndvi": -0.16899
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5997,
+          "mean_ndvi": 0.48122,
+          "min_ndvi": -0.18497
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 6010,
+          "mean_ndvi": 0.49194,
+          "min_ndvi": -0.18334
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5981,
+          "mean_ndvi": 0.48294,
+          "min_ndvi": -0.16245
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Vehari::tile_0",
+      "district": "Vehari",
+      "tile_id": 0,
+      "cloud_fraction": 0.23163,
+      "mean_ndvi": 0.48438,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5128,
+          "mean_ndvi": 0.48007,
+          "min_ndvi": -0.17797
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5033,
+          "mean_ndvi": 0.48932,
+          "min_ndvi": -0.17145
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4990,
+          "mean_ndvi": 0.48554,
+          "min_ndvi": -0.1848
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5007,
+          "mean_ndvi": 0.48662,
+          "min_ndvi": -0.17764
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5043,
+          "mean_ndvi": 0.48971,
+          "min_ndvi": -0.17649
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5117,
+          "mean_ndvi": 0.48304,
+          "min_ndvi": -0.17225
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5028,
+          "mean_ndvi": 0.48294,
+          "min_ndvi": -0.17229
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4979,
+          "mean_ndvi": 0.48592,
+          "min_ndvi": -0.17711
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4983,
+          "mean_ndvi": 0.483,
+          "min_ndvi": -0.16764
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5048,
+          "mean_ndvi": 0.47779,
+          "min_ndvi": -0.1815
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Vehari::tile_1",
+      "district": "Vehari",
+      "tile_id": 1,
+      "cloud_fraction": 0.1272,
+      "mean_ndvi": 0.48545,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5806,
+          "mean_ndvi": 0.48285,
+          "min_ndvi": -0.18266
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5708,
+          "mean_ndvi": 0.482,
+          "min_ndvi": -0.17771
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5729,
+          "mean_ndvi": 0.48698,
+          "min_ndvi": -0.17369
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5678,
+          "mean_ndvi": 0.48756,
+          "min_ndvi": -0.17082
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5686,
+          "mean_ndvi": 0.48839,
+          "min_ndvi": -0.175
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5804,
+          "mean_ndvi": 0.48639,
+          "min_ndvi": -0.18346
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5667,
+          "mean_ndvi": 0.48237,
+          "min_ndvi": -0.17776
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5716,
+          "mean_ndvi": 0.48477,
+          "min_ndvi": -0.16649
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5684,
+          "mean_ndvi": 0.48511,
+          "min_ndvi": -0.1806
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5722,
+          "mean_ndvi": 0.48812,
+          "min_ndvi": -0.17221
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Vehari::tile_2",
+      "district": "Vehari",
+      "tile_id": 2,
+      "cloud_fraction": 0.28532,
+      "mean_ndvi": 0.48476,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4765,
+          "mean_ndvi": 0.48519,
+          "min_ndvi": -0.18491
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4606,
+          "mean_ndvi": 0.48558,
+          "min_ndvi": -0.17195
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4687,
+          "mean_ndvi": 0.48425,
+          "min_ndvi": -0.16664
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4659,
+          "mean_ndvi": 0.48511,
+          "min_ndvi": -0.17238
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4677,
+          "mean_ndvi": 0.48386,
+          "min_ndvi": -0.17181
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4759,
+          "mean_ndvi": 0.48088,
+          "min_ndvi": -0.1737
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4638,
+          "mean_ndvi": 0.48105,
+          "min_ndvi": -0.17118
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4673,
+          "mean_ndvi": 0.48715,
+          "min_ndvi": -0.15096
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4667,
+          "mean_ndvi": 0.48479,
+          "min_ndvi": -0.18238
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4706,
+          "mean_ndvi": 0.48976,
+          "min_ndvi": -0.16004
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Vehari::tile_3",
+      "district": "Vehari",
+      "tile_id": 3,
+      "cloud_fraction": 0.201,
+      "mean_ndvi": 0.48578,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 5328,
+          "mean_ndvi": 0.48089,
+          "min_ndvi": -0.16847
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5241,
+          "mean_ndvi": 0.49038,
+          "min_ndvi": -0.18684
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5205,
+          "mean_ndvi": 0.48688,
+          "min_ndvi": -0.16783
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5199,
+          "mean_ndvi": 0.48868,
+          "min_ndvi": -0.17968
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5206,
+          "mean_ndvi": 0.48767,
+          "min_ndvi": -0.18398
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 5320,
+          "mean_ndvi": 0.48579,
+          "min_ndvi": -0.16494
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5219,
+          "mean_ndvi": 0.48633,
+          "min_ndvi": -0.17852
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5205,
+          "mean_ndvi": 0.48675,
+          "min_ndvi": -0.16761
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5238,
+          "mean_ndvi": 0.48393,
+          "min_ndvi": -0.17756
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5202,
+          "mean_ndvi": 0.48063,
+          "min_ndvi": -0.18126
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Vehari::tile_4",
+      "district": "Vehari",
+      "tile_id": 4,
+      "cloud_fraction": 0.08989,
+      "mean_ndvi": 0.48484,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6060,
+          "mean_ndvi": 0.48015,
+          "min_ndvi": -0.1652
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 5931,
+          "mean_ndvi": 0.4808,
+          "min_ndvi": -0.18767
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 5907,
+          "mean_ndvi": 0.48025,
+          "min_ndvi": -0.17271
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 5941,
+          "mean_ndvi": 0.48632,
+          "min_ndvi": -0.18763
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 5959,
+          "mean_ndvi": 0.48988,
+          "min_ndvi": -0.17967
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6071,
+          "mean_ndvi": 0.48357,
+          "min_ndvi": -0.18121
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 5977,
+          "mean_ndvi": 0.48638,
+          "min_ndvi": -0.16893
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 5931,
+          "mean_ndvi": 0.48625,
+          "min_ndvi": -0.17552
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 5957,
+          "mean_ndvi": 0.48795,
+          "min_ndvi": -0.17599
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 5911,
+          "mean_ndvi": 0.4869,
+          "min_ndvi": -0.17836
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Vehari::tile_5",
+      "district": "Vehari",
+      "tile_id": 5,
+      "cloud_fraction": 0.06657,
+      "mean_ndvi": 0.44527,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 6229,
+          "mean_ndvi": 0.09845,
+          "min_ndvi": 0.09841
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 6100,
+          "mean_ndvi": 0.48064,
+          "min_ndvi": -0.18182
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 6096,
+          "mean_ndvi": 0.48695,
+          "min_ndvi": -0.17934
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 6081,
+          "mean_ndvi": 0.48235,
+          "min_ndvi": -0.18161
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 6096,
+          "mean_ndvi": 0.48337,
+          "min_ndvi": -0.18545
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 6181,
+          "mean_ndvi": 0.48086,
+          "min_ndvi": -0.17842
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 6074,
+          "mean_ndvi": 0.48472,
+          "min_ndvi": -0.1695
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 6131,
+          "mean_ndvi": 0.4871,
+          "min_ndvi": -0.18008
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 6104,
+          "mean_ndvi": 0.48664,
+          "min_ndvi": -0.17413
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 6081,
+          "mean_ndvi": 0.48877,
+          "min_ndvi": -0.18073
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Vehari",
+          "tile_id": 5,
+          "field_id": 1,
+          "mean_ndvi": 0.09845,
+          "severity": "HIGH"
+        }
+      ]
+    },
+    {
+      "task_id": "Vehari::tile_6",
+      "district": "Vehari",
+      "tile_id": 6,
+      "cloud_fraction": 0.2775,
+      "mean_ndvi": 0.48554,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4829,
+          "mean_ndvi": 0.48543,
+          "min_ndvi": -0.17251
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4655,
+          "mean_ndvi": 0.49305,
+          "min_ndvi": -0.18094
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4781,
+          "mean_ndvi": 0.48458,
+          "min_ndvi": -0.16863
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4764,
+          "mean_ndvi": 0.48523,
+          "min_ndvi": -0.17315
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4682,
+          "mean_ndvi": 0.48118,
+          "min_ndvi": -0.17485
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4784,
+          "mean_ndvi": 0.48359,
+          "min_ndvi": -0.17066
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4736,
+          "mean_ndvi": 0.48693,
+          "min_ndvi": -0.17336
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4684,
+          "mean_ndvi": 0.49099,
+          "min_ndvi": -0.16417
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4735,
+          "mean_ndvi": 0.48075,
+          "min_ndvi": -0.16597
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4700,
+          "mean_ndvi": 0.48379,
+          "min_ndvi": -0.18641
+        }
+      ],
+      "alerts": []
+    },
+    {
+      "task_id": "Vehari::tile_7",
+      "district": "Vehari",
+      "tile_id": 7,
+      "cloud_fraction": 0.31729,
+      "mean_ndvi": 0.44961,
+      "field_stats": [
+        {
+          "field_id": 1,
+          "valid_pixels": 4472,
+          "mean_ndvi": 0.49199,
+          "min_ndvi": -0.18089
+        },
+        {
+          "field_id": 2,
+          "valid_pixels": 4478,
+          "mean_ndvi": 0.4891,
+          "min_ndvi": -0.1593
+        },
+        {
+          "field_id": 3,
+          "valid_pixels": 4490,
+          "mean_ndvi": 0.12621,
+          "min_ndvi": 0.12621
+        },
+        {
+          "field_id": 4,
+          "valid_pixels": 4492,
+          "mean_ndvi": 0.48628,
+          "min_ndvi": -0.18065
+        },
+        {
+          "field_id": 5,
+          "valid_pixels": 4400,
+          "mean_ndvi": 0.48133,
+          "min_ndvi": -0.18129
+        },
+        {
+          "field_id": 6,
+          "valid_pixels": 4492,
+          "mean_ndvi": 0.4858,
+          "min_ndvi": -0.17024
+        },
+        {
+          "field_id": 7,
+          "valid_pixels": 4460,
+          "mean_ndvi": 0.48294,
+          "min_ndvi": -0.17535
+        },
+        {
+          "field_id": 8,
+          "valid_pixels": 4531,
+          "mean_ndvi": 0.48237,
+          "min_ndvi": -0.16288
+        },
+        {
+          "field_id": 9,
+          "valid_pixels": 4438,
+          "mean_ndvi": 0.48637,
+          "min_ndvi": -0.17612
+        },
+        {
+          "field_id": 10,
+          "valid_pixels": 4489,
+          "mean_ndvi": 0.48496,
+          "min_ndvi": -0.18722
+        }
+      ],
+      "alerts": [
+        {
+          "district": "Vehari",
+          "tile_id": 7,
+          "field_id": 3,
+          "mean_ndvi": 0.12621,
+          "severity": "HIGH"
+        }
+      ]
+    }
+  ]
+}
